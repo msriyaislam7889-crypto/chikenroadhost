@@ -1,0 +1,681 @@
+ 
+<!doctype html>
+<html class="no-js" lang="en-US">
+
+<head><meta charset="UTF-8"><script>if(navigator.userAgent.match(/MSIE|Internet Explorer/i)||navigator.userAgent.match(/Trident\/7\..*?rv:11/i)){var href=document.location.href;if(!href.match(/[?&]nowprocket/)){if(href.indexOf("?")==-1){if(href.indexOf("#")==-1){document.location.href=href+"?nowprocket=1"}else{document.location.href=href.replace("#","?nowprocket=1#")}}else{if(href.indexOf("#")==-1){document.location.href=href+"&nowprocket=1"}else{document.location.href=href.replace("#","&nowprocket=1#")}}}}</script><script>(()=>{class RocketLazyLoadScripts{constructor(){this.v="1.2.6",this.triggerEvents=["keydown","mousedown","mousemove","touchmove","touchstart","touchend","wheel"],this.userEventHandler=this.t.bind(this),this.touchStartHandler=this.i.bind(this),this.touchMoveHandler=this.o.bind(this),this.touchEndHandler=this.h.bind(this),this.clickHandler=this.u.bind(this),this.interceptedClicks=[],this.interceptedClickListeners=[],this.l(this),window.addEventListener("pageshow",(t=>{this.persisted=t.persisted,this.everythingLoaded&&this.m()})),this.CSPIssue=sessionStorage.getItem("rocketCSPIssue"),document.addEventListener("securitypolicyviolation",(t=>{this.CSPIssue||"script-src-elem"!==t.violatedDirective||"data"!==t.blockedURI||(this.CSPIssue=!0,sessionStorage.setItem("rocketCSPIssue",!0))})),document.addEventListener("DOMContentLoaded",(()=>{this.k()})),this.delayedScripts={normal:[],async:[],defer:[]},this.trash=[],this.allJQueries=[]}p(t){document.hidden?t.t():(this.triggerEvents.forEach((e=>window.addEventListener(e,t.userEventHandler,{passive:!0}))),window.addEventListener("touchstart",t.touchStartHandler,{passive:!0}),window.addEventListener("mousedown",t.touchStartHandler),document.addEventListener("visibilitychange",t.userEventHandler))}_(){this.triggerEvents.forEach((t=>window.removeEventListener(t,this.userEventHandler,{passive:!0}))),document.removeEventListener("visibilitychange",this.userEventHandler)}i(t){"HTML"!==t.target.tagName&&(window.addEventListener("touchend",this.touchEndHandler),window.addEventListener("mouseup",this.touchEndHandler),window.addEventListener("touchmove",this.touchMoveHandler,{passive:!0}),window.addEventListener("mousemove",this.touchMoveHandler),t.target.addEventListener("click",this.clickHandler),this.L(t.target,!0),this.S(t.target,"onclick","rocket-onclick"),this.C())}o(t){window.removeEventListener("touchend",this.touchEndHandler),window.removeEventListener("mouseup",this.touchEndHandler),window.removeEventListener("touchmove",this.touchMoveHandler,{passive:!0}),window.removeEventListener("mousemove",this.touchMoveHandler),t.target.removeEventListener("click",this.clickHandler),this.L(t.target,!1),this.S(t.target,"rocket-onclick","onclick"),this.M()}h(){window.removeEventListener("touchend",this.touchEndHandler),window.removeEventListener("mouseup",this.touchEndHandler),window.removeEventListener("touchmove",this.touchMoveHandler,{passive:!0}),window.removeEventListener("mousemove",this.touchMoveHandler)}u(t){t.target.removeEventListener("click",this.clickHandler),this.L(t.target,!1),this.S(t.target,"rocket-onclick","onclick"),this.interceptedClicks.push(t),t.preventDefault(),t.stopPropagation(),t.stopImmediatePropagation(),this.M()}O(){window.removeEventListener("touchstart",this.touchStartHandler,{passive:!0}),window.removeEventListener("mousedown",this.touchStartHandler),this.interceptedClicks.forEach((t=>{t.target.dispatchEvent(new MouseEvent("click",{view:t.view,bubbles:!0,cancelable:!0}))}))}l(t){EventTarget.prototype.addEventListenerWPRocketBase=EventTarget.prototype.addEventListener,EventTarget.prototype.addEventListener=function(e,i,o){"click"!==e||t.windowLoaded||i===t.clickHandler||t.interceptedClickListeners.push({target:this,func:i,options:o}),(this||window).addEventListenerWPRocketBase(e,i,o)}}L(t,e){this.interceptedClickListeners.forEach((i=>{i.target===t&&(e?t.removeEventListener("click",i.func,i.options):t.addEventListener("click",i.func,i.options))})),t.parentNode!==document.documentElement&&this.L(t.parentNode,e)}D(){return new Promise((t=>{this.P?this.M=t:t()}))}C(){this.P=!0}M(){this.P=!1}S(t,e,i){t.hasAttribute&&t.hasAttribute(e)&&(event.target.setAttribute(i,event.target.getAttribute(e)),event.target.removeAttribute(e))}t(){this._(this),"loading"===document.readyState?document.addEventListener("DOMContentLoaded",this.R.bind(this)):this.R()}k(){let t=[];document.querySelectorAll("script[type=rocketlazyloadscript][data-rocket-src]").forEach((e=>{let i=e.getAttribute("data-rocket-src");if(i&&!i.startsWith("data:")){0===i.indexOf("//")&&(i=location.protocol+i);try{const o=new URL(i).origin;o!==location.origin&&t.push({src:o,crossOrigin:e.crossOrigin||"module"===e.getAttribute("data-rocket-type")})}catch(t){}}})),t=[...new Map(t.map((t=>[JSON.stringify(t),t]))).values()],this.T(t,"preconnect")}async R(){this.lastBreath=Date.now(),this.j(this),this.F(this),this.I(),this.W(),this.q(),await this.A(this.delayedScripts.normal),await this.A(this.delayedScripts.defer),await this.A(this.delayedScripts.async);try{await this.U(),await this.H(this),await this.J()}catch(t){console.error(t)}window.dispatchEvent(new Event("rocket-allScriptsLoaded")),this.everythingLoaded=!0,this.D().then((()=>{this.O()})),this.N()}W(){document.querySelectorAll("script[type=rocketlazyloadscript]").forEach((t=>{t.hasAttribute("data-rocket-src")?t.hasAttribute("async")&&!1!==t.async?this.delayedScripts.async.push(t):t.hasAttribute("defer")&&!1!==t.defer||"module"===t.getAttribute("data-rocket-type")?this.delayedScripts.defer.push(t):this.delayedScripts.normal.push(t):this.delayedScripts.normal.push(t)}))}async B(t){if(await this.G(),!0!==t.noModule||!("noModule"in HTMLScriptElement.prototype))return new Promise((e=>{let i;function o(){(i||t).setAttribute("data-rocket-status","executed"),e()}try{if(navigator.userAgent.indexOf("Firefox/")>0||""===navigator.vendor||this.CSPIssue)i=document.createElement("script"),[...t.attributes].forEach((t=>{let e=t.nodeName;"type"!==e&&("data-rocket-type"===e&&(e="type"),"data-rocket-src"===e&&(e="src"),i.setAttribute(e,t.nodeValue))})),t.text&&(i.text=t.text),i.hasAttribute("src")?(i.addEventListener("load",o),i.addEventListener("error",(function(){i.setAttribute("data-rocket-status","failed-network"),e()})),setTimeout((()=>{i.isConnected||e()}),1)):(i.text=t.text,o()),t.parentNode.replaceChild(i,t);else{const i=t.getAttribute("data-rocket-type"),s=t.getAttribute("data-rocket-src");i?(t.type=i,t.removeAttribute("data-rocket-type")):t.removeAttribute("type"),t.addEventListener("load",o),t.addEventListener("error",(i=>{this.CSPIssue&&i.target.src.startsWith("data:")?(console.log("WPRocket: data-uri blocked by CSP -> fallback"),t.removeAttribute("src"),this.B(t).then(e)):(t.setAttribute("data-rocket-status","failed-network"),e())})),s?(t.removeAttribute("data-rocket-src"),t.src=s):t.src="data:text/javascript;base64,"+window.btoa(unescape(encodeURIComponent(t.text)))}}catch(i){t.setAttribute("data-rocket-status","failed-transform"),e()}}));t.setAttribute("data-rocket-status","skipped")}async A(t){const e=t.shift();return e&&e.isConnected?(await this.B(e),this.A(t)):Promise.resolve()}q(){this.T([...this.delayedScripts.normal,...this.delayedScripts.defer,...this.delayedScripts.async],"preload")}T(t,e){var i=document.createDocumentFragment();t.forEach((t=>{const o=t.getAttribute&&t.getAttribute("data-rocket-src")||t.src;if(o&&!o.startsWith("data:")){const s=document.createElement("link");s.href=o,s.rel=e,"preconnect"!==e&&(s.as="script"),t.getAttribute&&"module"===t.getAttribute("data-rocket-type")&&(s.crossOrigin=!0),t.crossOrigin&&(s.crossOrigin=t.crossOrigin),t.integrity&&(s.integrity=t.integrity),i.appendChild(s),this.trash.push(s)}})),document.head.appendChild(i)}j(t){let e={};function i(i,o){return e[o].eventsToRewrite.indexOf(i)>=0&&!t.everythingLoaded?"rocket-"+i:i}function o(t,o){!function(t){e[t]||(e[t]={originalFunctions:{add:t.addEventListener,remove:t.removeEventListener},eventsToRewrite:[]},t.addEventListener=function(){arguments[0]=i(arguments[0],t),e[t].originalFunctions.add.apply(t,arguments)},t.removeEventListener=function(){arguments[0]=i(arguments[0],t),e[t].originalFunctions.remove.apply(t,arguments)})}(t),e[t].eventsToRewrite.push(o)}function s(e,i){let o=e[i];e[i]=null,Object.defineProperty(e,i,{get:()=>o||function(){},set(s){t.everythingLoaded?o=s:e["rocket"+i]=o=s}})}o(document,"DOMContentLoaded"),o(window,"DOMContentLoaded"),o(window,"load"),o(window,"pageshow"),o(document,"readystatechange"),s(document,"onreadystatechange"),s(window,"onload"),s(window,"onpageshow");try{Object.defineProperty(document,"readyState",{get:()=>t.rocketReadyState,set(e){t.rocketReadyState=e},configurable:!0}),document.readyState="loading"}catch(t){console.log("WPRocket DJE readyState conflict, bypassing")}}F(t){let e;function i(e){return t.everythingLoaded?e:e.split(" ").map((t=>"load"===t||0===t.indexOf("load.")?"rocket-jquery-load":t)).join(" ")}function o(o){function s(t){const e=o.fn[t];o.fn[t]=o.fn.init.prototype[t]=function(){return this[0]===window&&("string"==typeof arguments[0]||arguments[0]instanceof String?arguments[0]=i(arguments[0]):"object"==typeof arguments[0]&&Object.keys(arguments[0]).forEach((t=>{const e=arguments[0][t];delete arguments[0][t],arguments[0][i(t)]=e}))),e.apply(this,arguments),this}}o&&o.fn&&!t.allJQueries.includes(o)&&(o.fn.ready=o.fn.init.prototype.ready=function(e){return t.domReadyFired?e.bind(document)(o):document.addEventListener("rocket-DOMContentLoaded",(()=>e.bind(document)(o))),o([])},s("on"),s("one"),t.allJQueries.push(o)),e=o}o(window.jQuery),Object.defineProperty(window,"jQuery",{get:()=>e,set(t){o(t)}})}async H(t){const e=document.querySelector("script[data-webpack]");e&&(await async function(){return new Promise((t=>{e.addEventListener("load",t),e.addEventListener("error",t)}))}(),await t.K(),await t.H(t))}async U(){this.domReadyFired=!0;try{document.readyState="interactive"}catch(t){}await this.G(),document.dispatchEvent(new Event("rocket-readystatechange")),await this.G(),document.rocketonreadystatechange&&document.rocketonreadystatechange(),await this.G(),document.dispatchEvent(new Event("rocket-DOMContentLoaded")),await this.G(),window.dispatchEvent(new Event("rocket-DOMContentLoaded"))}async J(){try{document.readyState="complete"}catch(t){}await this.G(),document.dispatchEvent(new Event("rocket-readystatechange")),await this.G(),document.rocketonreadystatechange&&document.rocketonreadystatechange(),await this.G(),window.dispatchEvent(new Event("rocket-load")),await this.G(),window.rocketonload&&window.rocketonload(),await this.G(),this.allJQueries.forEach((t=>t(window).trigger("rocket-jquery-load"))),await this.G();const t=new Event("rocket-pageshow");t.persisted=this.persisted,window.dispatchEvent(t),await this.G(),window.rocketonpageshow&&window.rocketonpageshow({persisted:this.persisted}),this.windowLoaded=!0}m(){document.onreadystatechange&&document.onreadystatechange(),window.onload&&window.onload(),window.onpageshow&&window.onpageshow({persisted:this.persisted})}I(){const t=new Map;document.write=document.writeln=function(e){const i=document.currentScript;i||console.error("WPRocket unable to document.write this: "+e);const o=document.createRange(),s=i.parentElement;let n=t.get(i);void 0===n&&(n=i.nextSibling,t.set(i,n));const c=document.createDocumentFragment();o.setStart(c,0),c.appendChild(o.createContextualFragment(e)),s.insertBefore(c,n)}}async G(){Date.now()-this.lastBreath>45&&(await this.K(),this.lastBreath=Date.now())}async K(){return document.hidden?new Promise((t=>setTimeout(t))):new Promise((t=>requestAnimationFrame(t)))}N(){this.trash.forEach((t=>t.remove()))}static run(){const t=new RocketLazyLoadScripts;t.p(t)}}RocketLazyLoadScripts.run()})();</script>
+	
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name='robots' content='index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1' />
+	<style></style>
+	<link rel="alternate" href="https://chikenroad.net/" hreflang="en" />
+<link rel="alternate" href="https://chikenroad.net/it/" hreflang="it" />
+<link rel="alternate" href="https://chikenroad.net/es/" hreflang="es" />
+<link rel="alternate" href="https://chikenroad.net/tr/" hreflang="tr" />
+<link rel="alternate" href="https://chikenroad.net/hi/" hreflang="hi" />
+<link rel="alternate" href="https://chikenroad.net/fr/" hreflang="fr" />
+<link rel="alternate" href="https://chikenroad.net/uz/" hreflang="uz" />
+
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+	<!-- This site is optimized with the Yoast SEO plugin v24.4 - https://yoast.com/wordpress/plugins/seo/ -->
+	<title>Chicken Road Casino Game ⭐ Play &amp; Win Up to €20,000!</title><link rel="preload" data-rocket-preload as="font" href="https://fonts.gstatic.com/s/lato/v24/S6uyw4BMUTPHjx4wXg.woff2" crossorigin><link rel="preload" data-rocket-preload as="font" href="https://fonts.gstatic.com/s/lato/v24/S6u9w4BMUTPHh6UVSwiPGQ.woff2" crossorigin><link rel="preload" data-rocket-preload as="font" href="https://chikenroad.net/wp-content/themes/pokatheme/assets/public/fonts/pokatheme.woff?v=1.2" crossorigin><style id="wpr-usedcss">img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}img.emoji{display:inline!important;border:none!important;box-shadow:none!important;height:1em!important;width:1em!important;margin:0 .07em!important;vertical-align:-.1em!important;background:0 0!important;padding:0!important}:where(.wp-block-button__link){border-radius:9999px;box-shadow:none;padding:calc(.667em + 2px) calc(1.333em + 2px);text-decoration:none}:root :where(.wp-block-button .wp-block-button__link.is-style-outline),:root :where(.wp-block-button.is-style-outline>.wp-block-button__link){border:2px solid;padding:.667em 1.333em}:root :where(.wp-block-button .wp-block-button__link.is-style-outline:not(.has-text-color)),:root :where(.wp-block-button.is-style-outline>.wp-block-button__link:not(.has-text-color)){color:currentColor}:root :where(.wp-block-button .wp-block-button__link.is-style-outline:not(.has-background)),:root :where(.wp-block-button.is-style-outline>.wp-block-button__link:not(.has-background)){background-color:initial;background-image:none}:where(.wp-block-calendar table:not(.has-background) th){background:#ddd}.wp-block-columns{align-items:normal!important;box-sizing:border-box;display:flex;flex-wrap:wrap!important}@media (min-width:782px){.wp-block-columns{flex-wrap:nowrap!important}}@media (max-width:781px){.wp-block-columns:not(.is-not-stacked-on-mobile)>.wp-block-column{flex-basis:100%!important}}@media (min-width:782px){.wp-block-columns:not(.is-not-stacked-on-mobile)>.wp-block-column{flex-basis:0;flex-grow:1}}:where(.wp-block-columns){margin-bottom:1.75em}:where(.wp-block-columns.has-background){padding:1.25em 2.375em}.wp-block-column{flex-grow:1;min-width:0;overflow-wrap:break-word;word-break:break-word}:where(.wp-block-post-comments input[type=submit]){border:none}:where(.wp-block-cover-image:not(.has-text-color)),:where(.wp-block-cover:not(.has-text-color)){color:#fff}:where(.wp-block-cover-image.is-light:not(.has-text-color)),:where(.wp-block-cover.is-light:not(.has-text-color)){color:#000}:root :where(.wp-block-cover h1:not(.has-text-color)),:root :where(.wp-block-cover h2:not(.has-text-color)),:root :where(.wp-block-cover h3:not(.has-text-color)),:root :where(.wp-block-cover h4:not(.has-text-color)),:root :where(.wp-block-cover h5:not(.has-text-color)),:root :where(.wp-block-cover h6:not(.has-text-color)),:root :where(.wp-block-cover p:not(.has-text-color)){color:inherit}:where(.wp-block-file){margin-bottom:1.5em}:where(.wp-block-file__button){border-radius:2em;display:inline-block;padding:.5em 1em}:where(.wp-block-file__button):is(a):active,:where(.wp-block-file__button):is(a):focus,:where(.wp-block-file__button):is(a):hover,:where(.wp-block-file__button):is(a):visited{box-shadow:none;color:#fff;opacity:.85;text-decoration:none}:where(.wp-block-group.wp-block-group-is-layout-constrained){position:relative}.wp-block-image>a,.wp-block-image>figure>a{display:inline-block}.wp-block-image img{box-sizing:border-box;height:auto;max-width:100%;vertical-align:bottom}@media not (prefers-reduced-motion){.wp-block-image img.hide{visibility:hidden}.wp-block-image img.show{animation:.4s show-content-image}}.wp-block-image.aligncenter{text-align:center}.wp-block-image.alignfull>a{width:100%}.wp-block-image.alignfull img{height:auto;width:100%}.wp-block-image .aligncenter,.wp-block-image.aligncenter{display:table}.wp-block-image .aligncenter{margin-left:auto;margin-right:auto}.wp-block-image :where(figcaption){margin-bottom:1em;margin-top:.5em}:root :where(.wp-block-image.is-style-rounded img,.wp-block-image .is-style-rounded img){border-radius:9999px}.wp-block-image figure{margin:0}@keyframes show-content-image{0%{visibility:hidden}99%{visibility:hidden}to{visibility:visible}}:where(.wp-block-latest-comments:not([style*=line-height] .wp-block-latest-comments__comment)){line-height:1.1}:where(.wp-block-latest-comments:not([style*=line-height] .wp-block-latest-comments__comment-excerpt p)){line-height:1.8}:root :where(.wp-block-latest-posts.is-grid){padding:0}:root :where(.wp-block-latest-posts.wp-block-latest-posts__list){padding-left:0}ul{box-sizing:border-box}:root :where(.wp-block-list.has-background){padding:1.25em 2.375em}:where(.wp-block-navigation.has-background .wp-block-navigation-item a:not(.wp-element-button)),:where(.wp-block-navigation.has-background .wp-block-navigation-submenu a:not(.wp-element-button)){padding:.5em 1em}:where(.wp-block-navigation .wp-block-navigation__submenu-container .wp-block-navigation-item a:not(.wp-element-button)),:where(.wp-block-navigation .wp-block-navigation__submenu-container .wp-block-navigation-submenu a:not(.wp-element-button)),:where(.wp-block-navigation .wp-block-navigation__submenu-container .wp-block-navigation-submenu button.wp-block-navigation-item__content),:where(.wp-block-navigation .wp-block-navigation__submenu-container .wp-block-pages-list__item button.wp-block-navigation-item__content){padding:.5em 1em}:root :where(p.has-background){padding:1.25em 2.375em}:where(p.has-text-color:not(.has-link-color)) a{color:inherit}:where(.wp-block-post-comments-form) input:not([type=submit]),:where(.wp-block-post-comments-form) textarea{border:1px solid #949494;font-family:inherit;font-size:1em}:where(.wp-block-post-comments-form) input:where(:not([type=submit]):not([type=checkbox])),:where(.wp-block-post-comments-form) textarea{padding:calc(.667em + 2px)}:where(.wp-block-post-excerpt){box-sizing:border-box;margin-bottom:var(--wp--style--block-gap);margin-top:var(--wp--style--block-gap)}:where(.wp-block-preformatted.has-background){padding:1.25em 2.375em}:where(.wp-block-search__button){border:1px solid #ccc;padding:6px 10px}:where(.wp-block-search__input){font-family:inherit;font-size:inherit;font-style:inherit;font-weight:inherit;letter-spacing:inherit;line-height:inherit;text-transform:inherit}:where(.wp-block-search__button-inside .wp-block-search__inside-wrapper){border:1px solid #949494;box-sizing:border-box;padding:4px}:where(.wp-block-search__button-inside .wp-block-search__inside-wrapper) .wp-block-search__input{border:none;border-radius:0;padding:0 4px}:where(.wp-block-search__button-inside .wp-block-search__inside-wrapper) .wp-block-search__input:focus{outline:0}:where(.wp-block-search__button-inside .wp-block-search__inside-wrapper) :where(.wp-block-search__button){padding:4px 8px}.wp-block-separator{border:none;border-top:2px solid}:root :where(.wp-block-separator.is-style-dots){height:auto;line-height:1;text-align:center}:root :where(.wp-block-separator.is-style-dots):before{color:currentColor;content:"···";font-family:serif;font-size:1.5em;letter-spacing:2em;padding-left:2em}:root :where(.wp-block-site-logo.is-style-rounded){border-radius:9999px}:where(.wp-block-social-links:not(.is-style-logos-only)) .wp-social-link{background-color:#f0f0f0;color:#444}:where(.wp-block-social-links:not(.is-style-logos-only)) .wp-social-link-amazon{background-color:#f90;color:#fff}:where(.wp-block-social-links:not(.is-style-logos-only)) .wp-social-link-bandcamp{background-color:#1ea0c3;color:#fff}:where(.wp-block-social-links:not(.is-style-logos-only)) .wp-social-link-behance{background-color:#0757fe;color:#fff}:where(.wp-block-social-links:not(.is-style-logos-only)) .wp-social-link-bluesky{background-color:#0a7aff;color:#fff}:where(.wp-block-social-links:not(.is-style-logos-only)) .wp-social-link-codepen{background-color:#1e1f26;color:#fff}:where(.wp-block-social-links:not(.is-style-logos-only)) .wp-social-link-deviantart{background-color:#02e49b;color:#fff}:where(.wp-block-social-links:not(.is-style-logos-only)) .wp-social-link-discord{background-color:#5865f2;color:#fff}:where(.wp-block-social-links:not(.is-style-logos-only)) .wp-social-link-dribbble{background-color:#e94c89;color:#fff}:where(.wp-block-social-links:not(.is-style-logos-only)) .wp-social-link-dropbox{background-color:#4280ff;color:#fff}:where(.wp-block-social-links:not(.is-style-logos-only)) .wp-social-link-etsy{background-color:#f45800;color:#fff}:where(.wp-block-social-links:not(.is-style-logos-only)) .wp-social-link-facebook{background-color:#0866ff;color:#fff}:where(.wp-block-social-links:not(.is-style-logos-only)) .wp-social-link-fivehundredpx{background-color:#000;color:#fff}:where(.wp-block-social-links:not(.is-style-logos-only)) .wp-social-link-flickr{background-color:#0461dd;color:#fff}:where(.wp-block-social-links:not(.is-style-logos-only)) .wp-social-link-foursquare{background-color:#e65678;color:#fff}:where(.wp-block-social-links:not(.is-style-logos-only)) .wp-social-link-github{background-color:#24292d;color:#fff}:where(.wp-block-social-links:not(.is-style-logos-only)) .wp-social-link-goodreads{background-color:#eceadd;color:#382110}:where(.wp-block-social-links:not(.is-style-logos-only)) .wp-social-link-google{background-color:#ea4434;color:#fff}:where(.wp-block-social-links:not(.is-style-logos-only)) .wp-social-link-gravatar{background-color:#1d4fc4;color:#fff}:where(.wp-block-social-links:not(.is-style-logos-only)) .wp-social-link-instagram{background-color:#f00075;color:#fff}:where(.wp-block-social-links:not(.is-style-logos-only)) .wp-social-link-lastfm{background-color:#e21b24;color:#fff}:where(.wp-block-social-links:not(.is-style-logos-only)) .wp-social-link-linkedin{background-color:#0d66c2;color:#fff}:where(.wp-block-social-links:not(.is-style-logos-only)) .wp-social-link-mastodon{background-color:#3288d4;color:#fff}:where(.wp-block-social-links:not(.is-style-logos-only)) .wp-social-link-medium{background-color:#000;color:#fff}:where(.wp-block-social-links:not(.is-style-logos-only)) .wp-social-link-meetup{background-color:#f6405f;color:#fff}:where(.wp-block-social-links:not(.is-style-logos-only)) .wp-social-link-patreon{background-color:#000;color:#fff}:where(.wp-block-social-links:not(.is-style-logos-only)) .wp-social-link-pinterest{background-color:#e60122;color:#fff}:where(.wp-block-social-links:not(.is-style-logos-only)) .wp-social-link-pocket{background-color:#ef4155;color:#fff}:where(.wp-block-social-links:not(.is-style-logos-only)) .wp-social-link-reddit{background-color:#ff4500;color:#fff}:where(.wp-block-social-links:not(.is-style-logos-only)) .wp-social-link-skype{background-color:#0478d7;color:#fff}:where(.wp-block-social-links:not(.is-style-logos-only)) .wp-social-link-snapchat{background-color:#fefc00;color:#fff;stroke:#000}:where(.wp-block-social-links:not(.is-style-logos-only)) .wp-social-link-soundcloud{background-color:#ff5600;color:#fff}:where(.wp-block-social-links:not(.is-style-logos-only)) .wp-social-link-spotify{background-color:#1bd760;color:#fff}:where(.wp-block-social-links:not(.is-style-logos-only)) .wp-social-link-telegram{background-color:#2aabee;color:#fff}:where(.wp-block-social-links:not(.is-style-logos-only)) .wp-social-link-threads{background-color:#000;color:#fff}:where(.wp-block-social-links:not(.is-style-logos-only)) .wp-social-link-tiktok{background-color:#000;color:#fff}:where(.wp-block-social-links:not(.is-style-logos-only)) .wp-social-link-tumblr{background-color:#011835;color:#fff}:where(.wp-block-social-links:not(.is-style-logos-only)) .wp-social-link-twitch{background-color:#6440a4;color:#fff}:where(.wp-block-social-links:not(.is-style-logos-only)) .wp-social-link-twitter{background-color:#1da1f2;color:#fff}:where(.wp-block-social-links:not(.is-style-logos-only)) .wp-social-link-vimeo{background-color:#1eb7ea;color:#fff}:where(.wp-block-social-links:not(.is-style-logos-only)) .wp-social-link-vk{background-color:#4680c2;color:#fff}:where(.wp-block-social-links:not(.is-style-logos-only)) .wp-social-link-wordpress{background-color:#3499cd;color:#fff}:where(.wp-block-social-links:not(.is-style-logos-only)) .wp-social-link-whatsapp{background-color:#25d366;color:#fff}:where(.wp-block-social-links:not(.is-style-logos-only)) .wp-social-link-x{background-color:#000;color:#fff}:where(.wp-block-social-links:not(.is-style-logos-only)) .wp-social-link-yelp{background-color:#d32422;color:#fff}:where(.wp-block-social-links:not(.is-style-logos-only)) .wp-social-link-youtube{background-color:red;color:#fff}:where(.wp-block-social-links.is-style-logos-only) .wp-social-link{background:0 0}:where(.wp-block-social-links.is-style-logos-only) .wp-social-link svg{height:1.25em;width:1.25em}:where(.wp-block-social-links.is-style-logos-only) .wp-social-link-amazon{color:#f90}:where(.wp-block-social-links.is-style-logos-only) .wp-social-link-bandcamp{color:#1ea0c3}:where(.wp-block-social-links.is-style-logos-only) .wp-social-link-behance{color:#0757fe}:where(.wp-block-social-links.is-style-logos-only) .wp-social-link-bluesky{color:#0a7aff}:where(.wp-block-social-links.is-style-logos-only) .wp-social-link-codepen{color:#1e1f26}:where(.wp-block-social-links.is-style-logos-only) .wp-social-link-deviantart{color:#02e49b}:where(.wp-block-social-links.is-style-logos-only) .wp-social-link-discord{color:#5865f2}:where(.wp-block-social-links.is-style-logos-only) .wp-social-link-dribbble{color:#e94c89}:where(.wp-block-social-links.is-style-logos-only) .wp-social-link-dropbox{color:#4280ff}:where(.wp-block-social-links.is-style-logos-only) .wp-social-link-etsy{color:#f45800}:where(.wp-block-social-links.is-style-logos-only) .wp-social-link-facebook{color:#0866ff}:where(.wp-block-social-links.is-style-logos-only) .wp-social-link-fivehundredpx{color:#000}:where(.wp-block-social-links.is-style-logos-only) .wp-social-link-flickr{color:#0461dd}:where(.wp-block-social-links.is-style-logos-only) .wp-social-link-foursquare{color:#e65678}:where(.wp-block-social-links.is-style-logos-only) .wp-social-link-github{color:#24292d}:where(.wp-block-social-links.is-style-logos-only) .wp-social-link-goodreads{color:#382110}:where(.wp-block-social-links.is-style-logos-only) .wp-social-link-google{color:#ea4434}:where(.wp-block-social-links.is-style-logos-only) .wp-social-link-gravatar{color:#1d4fc4}:where(.wp-block-social-links.is-style-logos-only) .wp-social-link-instagram{color:#f00075}:where(.wp-block-social-links.is-style-logos-only) .wp-social-link-lastfm{color:#e21b24}:where(.wp-block-social-links.is-style-logos-only) .wp-social-link-linkedin{color:#0d66c2}:where(.wp-block-social-links.is-style-logos-only) .wp-social-link-mastodon{color:#3288d4}:where(.wp-block-social-links.is-style-logos-only) .wp-social-link-medium{color:#000}:where(.wp-block-social-links.is-style-logos-only) .wp-social-link-meetup{color:#f6405f}:where(.wp-block-social-links.is-style-logos-only) .wp-social-link-patreon{color:#000}:where(.wp-block-social-links.is-style-logos-only) .wp-social-link-pinterest{color:#e60122}:where(.wp-block-social-links.is-style-logos-only) .wp-social-link-pocket{color:#ef4155}:where(.wp-block-social-links.is-style-logos-only) .wp-social-link-reddit{color:#ff4500}:where(.wp-block-social-links.is-style-logos-only) .wp-social-link-skype{color:#0478d7}:where(.wp-block-social-links.is-style-logos-only) .wp-social-link-snapchat{color:#fff;stroke:#000}:where(.wp-block-social-links.is-style-logos-only) .wp-social-link-soundcloud{color:#ff5600}:where(.wp-block-social-links.is-style-logos-only) .wp-social-link-spotify{color:#1bd760}:where(.wp-block-social-links.is-style-logos-only) .wp-social-link-telegram{color:#2aabee}:where(.wp-block-social-links.is-style-logos-only) .wp-social-link-threads{color:#000}:where(.wp-block-social-links.is-style-logos-only) .wp-social-link-tiktok{color:#000}:where(.wp-block-social-links.is-style-logos-only) .wp-social-link-tumblr{color:#011835}:where(.wp-block-social-links.is-style-logos-only) .wp-social-link-twitch{color:#6440a4}:where(.wp-block-social-links.is-style-logos-only) .wp-social-link-twitter{color:#1da1f2}:where(.wp-block-social-links.is-style-logos-only) .wp-social-link-vimeo{color:#1eb7ea}:where(.wp-block-social-links.is-style-logos-only) .wp-social-link-vk{color:#4680c2}:where(.wp-block-social-links.is-style-logos-only) .wp-social-link-whatsapp{color:#25d366}:where(.wp-block-social-links.is-style-logos-only) .wp-social-link-wordpress{color:#3499cd}:where(.wp-block-social-links.is-style-logos-only) .wp-social-link-x{color:#000}:where(.wp-block-social-links.is-style-logos-only) .wp-social-link-yelp{color:#d32422}:where(.wp-block-social-links.is-style-logos-only) .wp-social-link-youtube{color:red}:root :where(.wp-block-social-links .wp-social-link a){padding:.25em}:root :where(.wp-block-social-links.is-style-logos-only .wp-social-link a){padding:0}:root :where(.wp-block-social-links.is-style-pill-shape .wp-social-link a){padding-left:.6666666667em;padding-right:.6666666667em}:root :where(.wp-block-tag-cloud.is-style-outline){display:flex;flex-wrap:wrap;gap:1ch}:root :where(.wp-block-tag-cloud.is-style-outline a){border:1px solid;font-size:unset!important;margin-right:0;padding:1ch 2ch;text-decoration:none!important}.wp-block-table{overflow-x:auto}.wp-block-table table{border-collapse:collapse;width:100%}.wp-block-table td{border:1px solid;padding:.5em}.wp-block-table .has-fixed-layout{table-layout:fixed;width:100%}.wp-block-table .has-fixed-layout td{word-break:break-word}.wp-block-table.aligncenter{display:table;width:auto}.wp-block-table.aligncenter td{word-break:break-word}:root :where(.wp-block-table-of-contents){box-sizing:border-box}:where(.wp-block-term-description){box-sizing:border-box;margin-bottom:var(--wp--style--block-gap);margin-top:var(--wp--style--block-gap)}:where(pre.wp-block-verse){font-family:inherit}:root{--wp--preset--font-size--normal:16px;--wp--preset--font-size--huge:42px}.has-text-align-center{text-align:center}.aligncenter{clear:both}html :where(.has-border-color){border-style:solid}html :where([style*=border-top-color]){border-top-style:solid}html :where([style*=border-right-color]){border-right-style:solid}html :where([style*=border-bottom-color]){border-bottom-style:solid}html :where([style*=border-left-color]){border-left-style:solid}html :where([style*=border-width]){border-style:solid}html :where([style*=border-top-width]){border-top-style:solid}html :where([style*=border-right-width]){border-right-style:solid}html :where([style*=border-bottom-width]){border-bottom-style:solid}html :where([style*=border-left-width]){border-left-style:solid}html :where(img[class*=wp-image-]){height:auto;max-width:100%}:where(figure){margin:0 0 1em}html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:var(--wp-admin--admin-bar--height,0px)}@media screen and (max-width:600px){html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:0px}}:root :where(.wp-block-image figcaption){color:#555;font-size:13px;text-align:center}.wp-block-image{margin:0 0 1em}:where(.wp-block-group.has-background){padding:1.25em 2.375em}.wp-block-separator{border:none;border-bottom:2px solid;margin-left:auto;margin-right:auto}.wp-block-separator.has-alpha-channel-opacity{opacity:1}.wp-block-separator:not(.is-style-wide):not(.is-style-dots){width:100px}.wp-block-table{margin:0 0 1em}.wp-block-table td{word-break:normal}.wp-block-table :where(figcaption){color:#555;font-size:13px;text-align:center}:root :where(.wp-block-template-part.has-background){margin-bottom:0;margin-top:0;padding:1.25em 2.375em}:root{--wp--preset--aspect-ratio--square:1;--wp--preset--aspect-ratio--4-3:4/3;--wp--preset--aspect-ratio--3-4:3/4;--wp--preset--aspect-ratio--3-2:3/2;--wp--preset--aspect-ratio--2-3:2/3;--wp--preset--aspect-ratio--16-9:16/9;--wp--preset--aspect-ratio--9-16:9/16;--wp--preset--color--black:#000000;--wp--preset--color--cyan-bluish-gray:#abb8c3;--wp--preset--color--white:#ffffff;--wp--preset--color--pale-pink:#f78da7;--wp--preset--color--vivid-red:#cf2e2e;--wp--preset--color--luminous-vivid-orange:#ff6900;--wp--preset--color--luminous-vivid-amber:#fcb900;--wp--preset--color--light-green-cyan:#7bdcb5;--wp--preset--color--vivid-green-cyan:#00d084;--wp--preset--color--pale-cyan-blue:#8ed1fc;--wp--preset--color--vivid-cyan-blue:#0693e3;--wp--preset--color--vivid-purple:#9b51e0;--wp--preset--color--poka-main-color:#44be4c;--wp--preset--color--poka-secondary-color:#ffc106;--wp--preset--color--poka-text-color:#1d2730;--wp--preset--color--poka-text-color-alt:#4a5b68;--wp--preset--color--poka-boxes-background-color:#f0f3f7;--wp--preset--color--poka-boxes-background-color-alt:#e8ecf2;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple:linear-gradient(135deg,rgba(6, 147, 227, 1) 0%,rgb(155, 81, 224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan:linear-gradient(135deg,rgb(122, 220, 180) 0%,rgb(0, 208, 130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange:linear-gradient(135deg,rgba(252, 185, 0, 1) 0%,rgba(255, 105, 0, 1) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red:linear-gradient(135deg,rgba(255, 105, 0, 1) 0%,rgb(207, 46, 46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray:linear-gradient(135deg,rgb(238, 238, 238) 0%,rgb(169, 184, 195) 100%);--wp--preset--gradient--cool-to-warm-spectrum:linear-gradient(135deg,rgb(74, 234, 220) 0%,rgb(151, 120, 209) 20%,rgb(207, 42, 186) 40%,rgb(238, 44, 130) 60%,rgb(251, 105, 98) 80%,rgb(254, 248, 76) 100%);--wp--preset--gradient--blush-light-purple:linear-gradient(135deg,rgb(255, 206, 236) 0%,rgb(152, 150, 240) 100%);--wp--preset--gradient--blush-bordeaux:linear-gradient(135deg,rgb(254, 205, 165) 0%,rgb(254, 45, 45) 50%,rgb(107, 0, 62) 100%);--wp--preset--gradient--luminous-dusk:linear-gradient(135deg,rgb(255, 203, 112) 0%,rgb(199, 81, 192) 50%,rgb(65, 88, 208) 100%);--wp--preset--gradient--pale-ocean:linear-gradient(135deg,rgb(255, 245, 203) 0%,rgb(182, 227, 212) 50%,rgb(51, 167, 181) 100%);--wp--preset--gradient--electric-grass:linear-gradient(135deg,rgb(202, 248, 128) 0%,rgb(113, 206, 126) 100%);--wp--preset--gradient--midnight:linear-gradient(135deg,rgb(2, 3, 129) 0%,rgb(40, 116, 252) 100%);--wp--preset--font-size--small:0.8rem;--wp--preset--font-size--medium:1.25rem;--wp--preset--font-size--large:2.25rem;--wp--preset--font-size--x-large:42px;--wp--preset--font-size--normal:1rem;--wp--preset--font-size--huge:2.625rem;--wp--preset--spacing--20:0.44rem;--wp--preset--spacing--30:0.67rem;--wp--preset--spacing--40:1rem;--wp--preset--spacing--50:1.5rem;--wp--preset--spacing--60:2.25rem;--wp--preset--spacing--70:3.38rem;--wp--preset--spacing--80:5.06rem;--wp--preset--shadow--natural:6px 6px 9px rgba(0, 0, 0, .2);--wp--preset--shadow--deep:12px 12px 50px rgba(0, 0, 0, .4);--wp--preset--shadow--sharp:6px 6px 0px rgba(0, 0, 0, .2);--wp--preset--shadow--outlined:6px 6px 0px -3px rgba(255, 255, 255, 1),6px 6px rgba(0, 0, 0, 1);--wp--preset--shadow--crisp:6px 6px 0px rgba(0, 0, 0, 1)}:root{--wp--style--global--content-size:var(--container-width-wp);--wp--style--global--wide-size:var(--container-width-wp)}:where(body){margin:0}.wp-site-blocks>.aligncenter{justify-content:center;margin-left:auto;margin-right:auto}:where(.wp-site-blocks)>*{margin-block-start:24px;margin-block-end:0}:where(.wp-site-blocks)>:first-child{margin-block-start:0}:where(.wp-site-blocks)>:last-child{margin-block-end:0}:root{--wp--style--block-gap:24px}:root :where(.is-layout-flow)>:first-child{margin-block-start:0}:root :where(.is-layout-flow)>:last-child{margin-block-end:0}:root :where(.is-layout-flow)>*{margin-block-start:24px;margin-block-end:0}:root :where(.is-layout-constrained)>:first-child{margin-block-start:0}:root :where(.is-layout-constrained)>:last-child{margin-block-end:0}:root :where(.is-layout-constrained)>*{margin-block-start:24px;margin-block-end:0}:root :where(.is-layout-flex){gap:24px}:root :where(.is-layout-grid){gap:24px}.is-layout-flow>.aligncenter{margin-left:auto!important;margin-right:auto!important}body .is-layout-flex{display:flex}.is-layout-flex{flex-wrap:wrap;align-items:center}.is-layout-flex>:is(*,div){margin:0}body{font-family:var(--main-font-family);font-size:var(--main-font-size);padding-top:0;padding-right:0;padding-bottom:0;padding-left:0}a:where(:not(.wp-element-button)){text-decoration:underline}h1{font-family:var(--headings-font-family);font-size:var(--h1-font-size);font-weight:var(--headings-font-weight);line-height:var(--headings-line-height);margin-bottom:var(--h1-margin)}h2{font-family:var(--headings-font-family);font-size:var(--h2-font-size);font-weight:var(--headings-font-weight);line-height:var(--headings-line-height);margin-bottom:var(--h1-margin)}h3{font-family:var(--headings-font-family);font-size:var(--h3-font-size);font-weight:var(--headings-font-weight);line-height:var(--headings-line-height);margin-bottom:var(--h3-margin)}h4{color:var(--boxes-text-color);font-family:var(--headings-font-family);font-size:var(--h4-font-size);font-weight:var(--headings-font-weight);line-height:var(--headings-line-height);margin-bottom:var(--h3-margin)}:root :where(.wp-element-button,.wp-block-button__link){background-color:#32373c;border-width:0;color:#fff;font-family:inherit;font-size:inherit;line-height:inherit;padding:calc(.667em + 2px) calc(1.333em + 2px);text-decoration:none}:root :where(.wp-block-pullquote){font-size:1.5em;line-height:1.6}@font-face{font-family:Lato;font-style:normal;font-weight:400;font-display:swap;src:url(https://fonts.gstatic.com/s/lato/v24/S6uyw4BMUTPHjx4wXg.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}@font-face{font-family:Lato;font-style:normal;font-weight:700;font-display:swap;src:url(https://fonts.gstatic.com/s/lato/v24/S6u9w4BMUTPHh6UVSwiPGQ.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}html{line-height:1.15;-webkit-text-size-adjust:100%}body{margin:0}main{display:block}h1{font-size:2em;margin:.67em 0}hr{box-sizing:content-box;height:0;overflow:visible}a{background-color:transparent}strong{font-weight:bolder}code{font-family:monospace,monospace;font-size:1em}small{font-size:80%}img{border-style:none}button,input,optgroup,select,textarea{font-family:inherit;font-size:100%;line-height:1.15;margin:0}button,input{overflow:visible}button,select{text-transform:none}[type=button],[type=reset],[type=submit],button{-webkit-appearance:button}[type=button]::-moz-focus-inner,[type=reset]::-moz-focus-inner,[type=submit]::-moz-focus-inner,button::-moz-focus-inner{border-style:none;padding:0}[type=button]:-moz-focusring,[type=reset]:-moz-focusring,[type=submit]:-moz-focusring,button:-moz-focusring{outline:ButtonText dotted 1px}fieldset{padding:.35em .75em .625em}legend{box-sizing:border-box;color:inherit;display:table;max-width:100%;padding:0;white-space:normal}progress{vertical-align:baseline}textarea{overflow:auto}[type=checkbox],[type=radio]{box-sizing:border-box;padding:0}[type=number]::-webkit-inner-spin-button,[type=number]::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}[type=search]::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}template{display:none}[hidden]{display:none}:root{--mm-ocd-width:80%;--mm-ocd-min-width:200px;--mm-ocd-max-width:440px}body.mm-ocd-opened{overflow-y:hidden;-ms-scroll-chaining:none;overscroll-behavior:none}.mm-ocd{position:fixed;top:0;right:0;bottom:100%;left:0;z-index:9999;overflow:hidden;-ms-scroll-chaining:none;overscroll-behavior:contain;background:rgba(0,0,0,0);-webkit-transition-property:bottom,background-color;-o-transition-property:bottom,background-color;transition-property:bottom,background-color;-webkit-transition-duration:0s,.3s;-o-transition-duration:0s,.3s;transition-duration:0s,.3s;-webkit-transition-timing-function:ease;-o-transition-timing-function:ease;transition-timing-function:ease;-webkit-transition-delay:0.45s,0.15s;-o-transition-delay:0.45s,0.15s;transition-delay:0.45s,0.15s}.mm-ocd--open{bottom:0;background:rgba(0,0,0,.25);-webkit-transition-delay:0s;-o-transition-delay:0s;transition-delay:0s}.mm-ocd__content{position:absolute;top:0;bottom:0;z-index:2;width:80%;width:var(--mm-ocd-width);min-width:200px;min-width:var(--mm-ocd-min-width);max-width:440px;max-width:var(--mm-ocd-max-width);background:#fff;-webkit-transition-property:-webkit-transform;transition-property:-webkit-transform;-o-transition-property:transform;transition-property:transform;transition-property:transform,-webkit-transform;-webkit-transition-duration:.3s;-o-transition-duration:.3s;transition-duration:.3s;-webkit-transition-timing-function:ease;-o-transition-timing-function:ease;transition-timing-function:ease}.mm-ocd--open .mm-ocd__content{-webkit-transform:translate3d(0,0,0);transform:translate3d(0,0,0)}.mm-ocd__backdrop{position:absolute;top:0;bottom:0;z-index:3;width:20%;width:calc(100% - var(--mm-ocd-width));min-width:calc(100% - 440px);min-width:calc(100% - var(--mm-ocd-max-width));max-width:calc(100% - 200px);max-width:calc(100% - var(--mm-ocd-min-width));background:rgba(3,2,1,0)}.mm-spn,.mm-spn a,.mm-spn li,.mm-spn span,.mm-spn ul{display:block;padding:0;margin:0;-webkit-box-sizing:border-box;box-sizing:border-box}:root{--mm-spn-item-height:50px;--mm-spn-item-indent:20px;--mm-spn-line-height:24px}.mm-spn{width:100%;height:100%;-webkit-tap-highlight-color:transparent;-webkit-overflow-scrolling:touch;overflow:hidden;-webkit-clip-path:inset(0 0 0 0);clip-path:inset(0 0 0 0);-webkit-transform:translateX(0);-ms-transform:translateX(0);transform:translateX(0)}.mm-spn ul{-webkit-overflow-scrolling:touch;position:fixed;top:0;left:100%;bottom:0;z-index:2;width:130%;padding-right:30%;line-height:24px;line-height:var(--mm-spn-line-height);overflow:visible;overflow-y:auto;background:inherit;-webkit-transition:left .3s;-o-transition:left .3s;transition:left .3s ease 0s;cursor:default}.mm-spn ul:after{content:"";display:block;height:50px;height:var(--mm-spn-item-height)}.mm-spn>ul{left:0}.mm-spn ul.mm-spn--open{left:0}.mm-spn li{position:relative;background:inherit;cursor:pointer}.mm-spn li:before{content:"";display:block;position:absolute;top:25px;top:calc(var(--mm-spn-item-height)/ 2);right:25px;right:calc(var(--mm-spn-item-height)/ 2);z-index:0;width:10px;height:10px;border-top:2px solid;border-right:2px solid;-webkit-transform:rotate(45deg) translate(0,-50%);-ms-transform:rotate(45deg) translate(0,-50%);transform:rotate(45deg) translate(0,-50%);opacity:.4}.mm-spn li:after{content:"";display:block;margin-left:20px;margin-left:var(--mm-spn-item-indent);border-top:1px solid;opacity:.15}.mm-spn a,.mm-spn span{position:relative;z-index:1;padding:13px 20px;padding:calc((var(--mm-spn-item-height) - var(--mm-spn-line-height))/ 2) var(--mm-spn-item-indent)}.mm-spn a{background:inherit;color:inherit;text-decoration:none}.mm-spn a:not(:last-child){width:calc(100% - 50px);width:calc(100% - var(--mm-spn-item-height))}.mm-spn a:not(:last-child):after{content:"";display:block;position:absolute;top:0;right:0;bottom:0;border-right:1px solid;opacity:.15}.mm-spn span{background:0 0}.tns-outer{padding:0!important}.tns-outer [hidden]{display:none!important}.tns-outer [aria-controls],.tns-outer [data-action]{cursor:pointer}.tns-slider{-webkit-transition:none;-moz-transition:none;transition:all 0s}.tns-slider>.tns-item{-webkit-box-sizing:border-box;-moz-box-sizing:border-box;box-sizing:border-box}.tns-no-calc{position:relative;left:0}.tns-autowidth{display:inline-block}.tns-lazy-img{-webkit-transition:opacity .6s;-moz-transition:opacity .6s;transition:opacity .6s;opacity:.6}.tns-lazy-img.tns-complete{opacity:1}.tns-ah{-webkit-transition:height;-moz-transition:height;transition:height 0s}.tns-ovh{overflow:hidden}.tns-visually-hidden{position:absolute;left:-10000em}.tns-transparent{opacity:0;visibility:hidden}.tns-fadeIn{opacity:1;z-index:0}.tns-fadeOut,.tns-normal{opacity:0;z-index:-1}.tns-vpfix{white-space:nowrap}.tns-vpfix>div,.tns-vpfix>li{display:inline-block}.tns-t-subp2{margin:0 auto;width:310px;position:relative;height:10px;overflow:hidden}.tns-t-ct{width:2333.3333333333%;width:-webkit-calc(100% * 70 / 3);width:-moz-calc(100% * 70 / 3);width:calc(100% * 70 / 3);position:absolute;right:0}.tns-t-ct:after{content:"";display:table;clear:both}.tns-t-ct>div{width:1.4285714286%;width:-webkit-calc(100% / 70);width:-moz-calc(100% / 70);width:calc(100% / 70);height:10px;float:left}.site-content .container table{border-collapse:collapse}.site-content .container table td{padding:5px;border:1px solid}:root{--main-font-family:inherit;--headings-font-family:inherit;--main-font-size:16px;--button-font-size:16px;--button-font-weight:400;--button-border-radius:20px;--main-font-color:#323335;--headings-font-family:"Roboto",sans-serif;--headings-line-height:1.2;--headings-font-weight:700;--h1-font-size:min(11vw, 3.125rem);--h2-font-size:min(8vw, 2.25rem);--h3-font-size:1.875rem;--h4-font-size:1.75rem;--h5-font-size:1.5rem;--h6-font-size:1.2rem;--h1-margin:1.563rem;--h3-margin:1.25rem;--header-background:#ffffff;--header-background-secondary:#f0f3f7;--header-text-color:#1d2730;--header-text-color-hover:#44be4c;--white:#fff;--black:#000;--body-background:#ffffff;--main-color:#44be4c;--secondary-color:#ffc106;--text-color:#1d2730;--boxes-background-color:#f0f3f7;--boxes-secondary-background-color:#e8ecf2;--boxes-text-color:#4a5b68;--rating-color:#ffc106;--footer-background:#ffffff;--text-color-alt:#4a5b68;--line-separator-color:#e8ecf2;--border-radius:8px;--text-color-alt-light:rgba(74, 91, 104, .1);--green-icon:#44be4c;--red-icon:#be444e;--primary-button-color:#44be4c;--primary-button-color-opacity:rgba(68, 190, 76, .05);--primary-button-text-color:#fff;--secondary-button-color:#ffc106;--secondary-button-text-color:#fff;--container-width:1210px;--container-width-wp:1180px;--container-pad:min(8vw, 15px)}.text-center{text-align:center}.row{display:-webkit-box;display:-ms-flexbox;display:flex;-ms-flex-wrap:wrap;flex-wrap:wrap}.col-4{-webkit-box-flex:33.3333333333%;-ms-flex:33.3333333333%;flex:33.3333333333%;max-width:33.3333333333%}.col-6{-webkit-box-flex:50%;-ms-flex:50%;flex:50%;max-width:50%}.col-8{-webkit-box-flex:66.6666666667%;-ms-flex:66.6666666667%;flex:66.6666666667%;max-width:66.6666666667%}.gap-20{margin-left:-20px}.gap-20>*{padding-left:20px}.gap-20{margin-top:-20px}.gap-20>*{padding-top:20px}::-moz-selection{background:#b3d4fc;text-shadow:none}::selection{background:#b3d4fc;text-shadow:none}hr{display:block;height:1px;border:0;border-top:1px solid #ccc;margin:1em 0;padding:0}canvas,iframe,img,svg{vertical-align:middle}fieldset{border:0;margin:0;padding:0}textarea{resize:vertical}img{max-width:100%;height:auto}button,input,select,textarea{font:inherit}a{text-decoration:none;color:inherit}.container{width:100%;max-width:var(--container-width);padding:0 var(--container-pad);margin:0 auto}*{margin:0;padding:0}*,:after,:before{-webkit-box-sizing:border-box;box-sizing:border-box}html{color:var(--main-font-color);font-family:var(--main-font-family);font-size:var(--main-font-size);font-weight:400;line-height:1.5}body{background-color:var(--body-background)}h1,h2,h3,h4{font-family:var(--headings-font-family)}img.size-full,img.size-large{max-width:100%;height:auto}.aligncenter,img.aligncenter{clear:both;display:block;margin-left:auto;margin-right:auto}img.aligncenter{margin-bottom:.75rem}@font-face{font-family:pokatheme;src:url("https://chikenroad.net/wp-content/themes/pokatheme/assets/public/fonts/pokatheme.eot?v=1.2");src:url("https://chikenroad.net/wp-content/themes/pokatheme/assets/public/fonts/pokatheme.eot?#iefix") format("embedded-opentype"),url("https://chikenroad.net/wp-content/themes/pokatheme/assets/public/fonts/pokatheme.woff?v=1.2") format("woff"),url("https://chikenroad.net/wp-content/themes/pokatheme/assets/public/fonts/pokatheme.ttf?v=1.2") format("truetype"),url("https://chikenroad.net/wp-content/themes/pokatheme/assets/public/fonts/pokatheme.svg#pokatheme") format("svg");font-weight:400;font-style:normal;font-display:swap}[class*=" poka-"]:before,[class^=poka-]:before{font-family:pokatheme!important;font-style:normal!important;font-weight:400!important;font-variant:normal!important;text-transform:none!important;speak:none;line-height:1;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}.poka-close:before{content:"t"}html{font-size:var(--main-font-size)}body{-webkit-hyphens:auto;-ms-hyphens:auto;hyphens:auto;word-wrap:break-word;overflow-wrap:break-word;color:var(--text-color);overflow-x:hidden}a{-webkit-transition:.3s;transition:all .3s ease}.wysiwyg-part{font-size:var(--main-font-size)}.wysiwyg-part h1{font-size:var(--h1-font-size);line-height:var(--headings-line-height);color:inherit;font-weight:var(--headings-font-weight);margin:var(--h1-margin) 0}.wysiwyg-part h1:first-of-type{margin-top:0}.wysiwyg-part h2{font-size:var(--h2-font-size);line-height:var(--headings-line-height);color:inherit;font-weight:var(--headings-font-weight);margin:var(--h1-margin) 0}.wysiwyg-part h2:first-of-type{margin-top:0}.wysiwyg-part h3:not(.review-title,.post-tile-title,.review-box-name){font-size:var(--h3-font-size);line-height:var(--headings-line-height);color:inherit;font-weight:var(--headings-font-weight);margin:var(--h3-margin) 0}.wysiwyg-part h4{font-size:var(--h4-font-size);line-height:var(--headings-line-height);color:var(--boxes-text-color);font-weight:var(--headings-font-weight);margin:var(--h3-margin) 0}.wysiwyg-part p{font-size:var(--main-font-size);line-height:1.7;color:inherit;font-weight:400;margin:1.25rem 0}.wysiwyg-part p:first-of-type{margin-top:0}.wysiwyg-part li a:not(.btn),.wysiwyg-part p a:not(.btn){text-decoration:underline;color:var(--main-color)}.wysiwyg-part li a:not(.btn):hover,.wysiwyg-part p a:not(.btn):hover{text-decoration:none}.wysiwyg-part>p small{color:var(--text-color);font-size:.75rem;letter-spacing:0;line-height:1.5}.wysiwyg-part ul{list-style:none;padding-left:1.875rem;font-size:1rem;line-height:1.3125rem;font-weight:400}.wysiwyg-part ul li{position:relative;margin-bottom:.9375rem;color:inherit}.wysiwyg-part ul li ul{margin-top:1.25rem}.wysiwyg-part ul li strong{font-weight:700}.wysiwyg-part ul>li::before{content:"l";position:absolute;color:var(--main-color);left:-1.875rem;top:3px;font-family:pokatheme!important;font-style:normal!important;font-weight:400!important;font-variant:normal!important;text-transform:none!important;line-height:1;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}.poka-scrollbar::-webkit-scrollbar{width:5px}.poka-scrollbar::-webkit-scrollbar-thumb{background:rgba(0,0,0,.15);border-radius:4px}.poka-scrollbar::-webkit-scrollbar-track{background:rgba(0,0,0,.05);border-radius:4px}#header-mobile-menu:not(.mm-spn){display:none}.mm-ocd__content{-webkit-box-shadow:10px 0 30px 0 rgba(0,0,0,.2);box-shadow:10px 0 30px 0 rgba(0,0,0,.2)}.header-menu{display:-webkit-box;display:-ms-flexbox;display:flex;-webkit-box-align:center;-ms-flex-align:center;align-items:center;-webkit-box-pack:center;-ms-flex-pack:center;justify-content:center;list-style:none;padding:23px 0}.header-menu>li{padding-left:1.25rem;padding-right:1.25rem;position:relative}.header-menu>li::before{content:"/";position:absolute;right:0;top:50%;-webkit-transform:translate(50%,-50%);transform:translate(50%,-50%);color:var(--header-text-color);opacity:.3}.header-menu>li:last-child::before{display:none}.header-menu li{position:relative}.header-menu li a{color:var(--header-text-color);display:block;font-size:1.125rem;letter-spacing:0}.header-menu li a:hover{color:var(--header-text-color-hover)}.wp-block-columns{margin-bottom:0}.wp-site-blocks{padding:90px var(--container-pad)}.wp-site-blocks>*{max-width:calc(var(--container-width) - var(--container-pad) * 2);margin-left:auto!important;margin-right:auto!important}.wp-site-blocks .alignfull{max-width:none;margin:0 calc(-1 * var(--container-pad))!important;width:auto}.wp-block-separator{opacity:1}.spinner{content:"";display:block;position:absolute;width:20px;height:20px;right:10px;top:50%;-webkit-transform:translateY(-50%);transform:translateY(-50%);border-radius:100%;border:4px solid gray;border-top:4px solid var(--white);-webkit-animation:.8s infinite spinnerAnim;animation:.8s infinite spinnerAnim;-webkit-transition:opacity .5s;transition:opacity .5s;opacity:0}.spinner.visible{opacity:1}@-webkit-keyframes spinnerAnim{0%{-webkit-transform:translateY(-50%) rotate(0);transform:translateY(-50%) rotate(0)}100%{-webkit-transform:translateY(-50%) rotate(360deg);transform:translateY(-50%) rotate(360deg)}}@keyframes spinnerAnim{0%{-webkit-transform:translateY(-50%) rotate(0);transform:translateY(-50%) rotate(0)}100%{-webkit-transform:translateY(-50%) rotate(360deg);transform:translateY(-50%) rotate(360deg)}}.review-box{background-color:var(--boxes-background-color);border-radius:var(--border-radius)}.review-box+.review-box{margin-top:10px}.table-header{display:-webkit-box;display:-ms-flexbox;display:flex;-webkit-box-pack:justify;-ms-flex-pack:justify;justify-content:space-between;-webkit-box-align:center;-ms-flex-align:center;align-items:center;margin-bottom:15px}.review-bonus{font-size:1.5rem;line-height:1.2;color:var(--boxes-text-color);text-align:center}.review-bonus strong{color:var(--main-color);font-weight:700}.tns-nav{font-size:0;margin:30px 0 0;display:-webkit-box;display:-ms-flexbox;display:flex;-webkit-box-align:center;-ms-flex-align:center;align-items:center;-webkit-box-pack:center;-ms-flex-pack:center;justify-content:center;height:20px}.tns-nav button{background-color:var(--secondary-color);border-radius:50%;border:none;height:18px;width:18px;margin:0 5px;padding:0;opacity:.26;-webkit-transition:.3s;transition:all .3s ease}.tns-nav button:hover{opacity:1}.tns-nav button.tns-nav-active{border-radius:var(--border-radius);height:20px;width:59px;opacity:1}footer{background-color:var(--footer-background)}@media screen and (max-width:992px){.wp-site-blocks{padding:50px var(--container-pad)}.table-header{display:block}}@media screen and (max-width:768px){.col-md-12{-webkit-box-flex:100%;-ms-flex:100%;flex:100%;max-width:100%}.wp-block-column>*{margin-bottom:var(--container-pad)}}@media print{*,::after,::before{background:#fff!important;color:#000!important;-webkit-box-shadow:none!important;box-shadow:none!important;text-shadow:none!important}a,a:visited{text-decoration:underline}a[href]::after{content:" (" attr(href) ")"}a[href^="#"]::after,a[href^="javascript:"]::after{content:""}img,tr{page-break-inside:avoid}h2,h3,p{orphans:3;widows:3}h2,h3{page-break-after:avoid}}:root{--main-font-family:Lato;--headings-font-family:Lato;--header-background:#0e1734;--header-background-secondary:#0e1734;--body-background:#141a39;--main-color:#ffffff;--text-color:#ffffff;--boxes-background-color:#bbbfbe;--footer-background:#babfbd;--main-font-size:17px;--headings-font-weight:800}.wp-site-blocks{padding-top:0}.glow-button{background:#ffd600;color:#000!important;padding:14px 35px;font-weight:900;border:none;border-radius:12px;box-shadow:0 6px 0 #c9a600;cursor:pointer;text-decoration:none!important;transition:all .3s ease}.glow-button:hover{background-color:#ffc400;box-shadow:0 6px 0 #a98e00}footer{background-color:#babfbd}.header-menu>li::before{display:none}table{width:100%;border-collapse:collapse;margin:20px 0;font-size:18px;color:#000}table td{padding:12px;text-align:left;background-color:#eaeaea;border-bottom:1px solid #ddd}table tbody tr:nth-child(2n){background-color:#c4c9c9;color:#000}table tbody tr:hover{background-color:#c4c9c9;color:#000}.wp-site-blocks{padding-bottom:10px}.footer{background:linear-gradient(90deg,#0e1734 26%,#d42191 100%);color:#fff;padding:3rem 1.5rem;font-family:sans-serif;font-size:.875rem}.footer-columns{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:2rem;margin-bottom:3rem;margin-left:120px}.footer-column h4{color:#fff;font-weight:900;margin-bottom:1rem;font-size:1.1rem}.footer-column ul{list-style:none;padding:0;margin:0}.footer-column li{margin-bottom:.5rem}.footer-column a{color:#fff;text-decoration:none;transition:color .3s ease;font-size:.9rem}.footer-column a:hover{color:#facc15}.footer-bottom{border-top:1px solid rgba(255,255,255,.1);padding-top:2rem;position:relative}.footer-logo{width:100px;height:auto;display:block;margin-bottom:1rem}.footer-text{max-width:800px;line-height:1.6;font-size:.875rem;z-index:1}.footer-logo-right{position:absolute;top:10rem;right:0;width:130px;height:auto;object-fit:contain}@media (max-width:768px){.footer{padding:2rem 1rem}.footer-columns{grid-template-columns:repeat(2,1fr);gap:1.5rem;margin-left:0}.footer-column h4{font-size:.95rem}.footer-column a{font-size:.85rem}.footer-logo{width:90px}.footer-text{font-size:.8rem}.footer-bottom{padding-top:2rem}.footer-logo-right{display:none}}header{width:100%;display:flex;align-items:center;justify-content:space-between;background:linear-gradient(90deg,#0e1734 26%,#d42191 100%);height:1-0px;position:relative;padding:0 20px;box-shadow:0 4px 12px rgba(0,0,0,.15),0 8px 24px rgba(0,0,0,.1);box-sizing:border-box}.logo img{max-height:70px;max-width:160px;margin-left:40px}.header-menu,.language-selector{display:flex;position:relative;font-family:sans-serif;gap:10px}.language-selector{width:180px;margin-left:500px}.header-menu{width:200px}.menu-dropdown,.selected-language{background-color:#0e1734;color:#fff;padding:10px 15px;border-radius:10px;cursor:pointer;display:flex;align-items:center;gap:10px;font-weight:700}.language-dropdown{position:absolute;top:100%;left:0;width:92%;background-color:#c4c7e3;color:#000;max-height:260px;overflow-y:auto;border-radius:0 0 15px 15px;box-shadow:0 8px 16px rgba(0,0,0,.2);display:none;z-index:999}.content-dropdown{position:absolute;top:76%;left:10px;width:90%;background-color:#c4c7e3;color:#000;max-height:260px;overflow-y:auto;border-radius:0 0 15px 15px;box-shadow:0 8px 16px rgba(0,0,0,.2);display:none;z-index:999}.content-dropdown li,.language-dropdown li{list-style:none;padding:10px 15px;display:flex;color:#000;align-items:center;gap:10px;cursor:pointer;transition:background .2s}.content-dropdown li:hover,.language-dropdown li:hover{background-color:#b3b7d3}.flag-icon{width:20px;height:15px;border-radius:2px;object-fit:cover}.burger-menu{display:none;font-size:30px;color:#fff;cursor:pointer;z-index:1001}#mobile-menu{display:none;position:absolute;top:80px;left:0;width:100%;background-color:#0e1734;flex-direction:column;gap:20px;padding:20px;z-index:1000}#mobile-menu.active{display:flex}.mobile-only{display:none}@media (max-width:768px){.header-menu,.language-selector{display:none;margin-left:0}.burger-menu{display:block}.mobile-only{display:block}header{height:auto;flex-wrap:wrap}.logo img{margin:10px 0}}.is-layout-flex>:is(*,div){margin-left:20px;margin-right:20px}.site-content p{color:#fff}.site-content h2{color:#fff;margin-top:40px}.site-content h3{color:#fff}.site-content ul,li{color:#fff}.demo-modal{display:none;position:absolute;z-index:99999;left:0;top:0;margin-bottom:250px;width:100%;height:100%;background-color:rgba(0,0,0,.4);justify-content:center;align-items:center}.demo-modal-content{background:#111;padding:20px;border-radius:10px;max-width:1200px;width:90%;position:relative;box-shadow:0 0 40px rgba(0,0,0,.5)}.close-btn{position:absolute;top:10px;right:15px;color:#fff;font-size:28px;font-weight:700;cursor:pointer;z-index:999999}.iframe-wrapper{width:100%;height:500px;overflow:hidden;position:relative}.iframe-wrapper iframe{position:absolute;top:-50px;left:10px;width:100%;height:550px;border:none}.chicken-road-container{background:linear-gradient(90deg,#0e1734 0,#d42191 100%);color:#fff;padding:60px 20px;margin-bottom:40px}.chicken-road-inner{display:flex;justify-content:space-between;align-items:center;max-width:1280px;margin:0 auto;gap:40px;flex-wrap:wrap}.text-content{flex:1 1 500px;max-width:600px}.text-content h1{font-size:48px;font-weight:800;margin-bottom:20px}.text-content p{font-size:18px;line-height:1.6;margin-bottom:40px;color:#c5c5db}.button-group{display:flex;gap:20px;flex-wrap:wrap}.btn-outline{background:0 0;border:2px solid #fc0;color:#fc0;padding:12px 28px;font-weight:700;border-radius:12px;cursor:pointer;transition:all .3s ease}.btn-filled{background:#ffd600;color:#111;padding:14px 32px;font-weight:800;border:none;border-radius:12px;box-shadow:0 6px 0 #c9a600;cursor:pointer;text-decoration:none;transition:all .3s ease}.btn-outline:hover{background-color:#fc0;color:#111}.btn-filled:hover{background-color:#ffc400;box-shadow:0 6px 0 #a98e00}.image-content{flex:1 1 400px;text-align:center}.image-content img{max-width:100%;height:auto}@media (max-width:768px){.chicken-road-inner{flex-direction:column;text-align:center}.button-group{flex-direction:column;align-items:center}.btn-filled,.btn-outline{width:80%;max-width:300px}}.shortcode-container{display:flex;align-items:flex-start;background-color:#fff;border-radius:10px;padding:20px;box-shadow:0 4px 8px rgba(0,0,0,.1);margin-bottom:20px}.shortcode-image{width:15%;text-align:center}.shortcode-image img{max-width:100%;height:auto;border-radius:10px;margin-bottom:10px}.shortcode-text{width:85%;padding-left:15px}.shortcode-text h3{font-size:18px;font-weight:700;margin-bottom:10px;color:#000!important}.shortcode-text p{font-size:16px;color:#333;line-height:1.5}.shortcode-container:hover{transform:translateY(-3px);box-shadow:0 6px 12px rgba(0,0,0,.15)}@media (max-width:768px){.shortcode-container{flex-direction:column;align-items:center;text-align:center}.shortcode-text{padding-left:0;width:100%}.shortcode-image{width:100px;margin-bottom:10px}}.styled-numbered-list{display:flex;flex-direction:column;gap:15px;margin-top:20px}.styled-list-item{display:flex;align-items:flex-start;gap:15px;font-size:16px;font-family:Arial,sans-serif}.list-number{width:40px;height:40px;display:flex;justify-content:center;align-items:center;background:linear-gradient(135deg,#fed702,#c9a603);color:#fff;font-weight:700;border-radius:50%;flex-shrink:0}.list-text{line-height:1.6}.reviews-section{background-color:#0c0c1f;color:#fff;padding:40px 20px;font-family:Arial,sans-serif;text-align:center}.alignfull{width:100vw;margin-left:calc(50% - 50vw);margin-right:calc(50% - 50vw);margin-top:0}.reviews-section h2{font-size:2rem;margin-bottom:20px}.write-review-btn{background:0 0;border:2px solid #facc15;padding:10px 20px;color:#facc15;font-weight:700;border-radius:8px;margin-bottom:30px;cursor:pointer}.reviews-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px;justify-items:center}.review-card{background-color:#1a1a2f;padding:20px;border-radius:10px;max-width:500px;text-align:left}.review-header{display:flex;justify-content:space-between;margin-bottom:10px;font-weight:700}.stars{color:gold;margin-bottom:10px}.modal{display:none;position:fixed;z-index:999;right:0;left:0;top:0;width:100vw;height:100vh;background-color:rgba(0,0,0,.7);align-items:center;justify-content:center}.modal-content{background:#2a3274;padding:30px;border-radius:15px;width:90%;max-width:600px;color:#fff;position:relative}.modal-content h3{margin-bottom:20px}.close{position:absolute;top:15px;right:20px;font-size:1.5rem;cursor:pointer}.form-group{margin-bottom:20px}.form-group.full-width{width:100%}input,textarea{width:100%;padding:12px;border-radius:10px;border:none;background:#cfd2f2;color:#000;font-size:1rem}textarea{height:100px;resize:none}.char-count{color:#f87171;font-size:.85rem;margin-top:5px;display:block}.add-review-btn{margin-top:10px;background:linear-gradient(#facc15,#fbbf24);border:none;padding:12px 30px;border-radius:10px;font-weight:700;cursor:pointer;color:#000}@media (max-width:600px){.reviews-grid{grid-template-columns:1fr}}.wp-container-core-columns-is-layout-28f84493{flex-wrap:nowrap}</style><link rel="preload" data-rocket-preload as="image" href="https://chikenroad.net/wp-content/uploads/2025/05/chicken-baner.png" fetchpriority="high"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Lato%3A400%2C400italic%2C700&#038;display=swap" /></noscript>
+	<meta name="description" content="Play Chicken Road with a 98% RTP, high volatility, and flexible bets from €0.01 to €200 ▶️ Try Chicken Road demo or bet for real cash!" />
+	<link rel="canonical" href="https://chikenroad.net/" />
+	<meta property="og:locale" content="en_US" />
+	<meta property="og:locale:alternate" content="it_IT" />
+	<meta property="og:locale:alternate" content="es_ES" />
+	<meta property="og:locale:alternate" content="tr_TR" />
+	<meta property="og:locale:alternate" content="hi_IN" />
+	<meta property="og:locale:alternate" content="fr_FR" />
+	<meta property="og:locale:alternate" content="uz_UZ" />
+	<meta property="og:type" content="website" />
+	<meta property="og:title" content="Chicken Road Casino Game ⭐ Play &amp; Win Up to €20,000!" />
+	<meta property="og:description" content="Play Chicken Road with a 98% RTP, high volatility, and flexible bets from €0.01 to €200 ▶️ Try Chicken Road demo or bet for real cash!" />
+	<meta property="og:url" content="https://chikenroad.net/" />
+	<meta property="og:site_name" content="Chicken Road" />
+	<meta property="article:modified_time" content="2025-05-30T12:08:54+00:00" />
+	<meta property="og:image" content="https://chikenroad.net/wp-content/uploads/2025/05/mobile-fon-597x1024.png" />
+	<meta name="twitter:card" content="summary_large_image" />
+	<script type="application/ld+json" class="yoast-schema-graph">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://chikenroad.net/","url":"https://chikenroad.net/","name":"Chicken Road Casino Game ⭐ Play & Win Up to €20,000!","isPartOf":{"@id":"https://chikenroad.net/#website"},"about":{"@id":"https://chikenroad.net/#organization"},"primaryImageOfPage":{"@id":"https://chikenroad.net/#primaryimage"},"image":{"@id":"https://chikenroad.net/#primaryimage"},"thumbnailUrl":"https://chikenroad.net/wp-content/uploads/2025/05/mobile-fon-597x1024.png","datePublished":"2023-03-13T23:13:23+00:00","dateModified":"2025-05-30T12:08:54+00:00","description":"Play Chicken Road with a 98% RTP, high volatility, and flexible bets from €0.01 to €200 ▶️ Try Chicken Road demo or bet for real cash!","breadcrumb":{"@id":"https://chikenroad.net/#breadcrumb"},"inLanguage":"en-US","potentialAction":[{"@type":"ReadAction","target":["https://chikenroad.net/"]}]},{"@type":"ImageObject","inLanguage":"en-US","@id":"https://chikenroad.net/#primaryimage","url":"https://chikenroad.net/wp-content/uploads/2025/05/mobile-fon.png","contentUrl":"https://chikenroad.net/wp-content/uploads/2025/05/mobile-fon.png","width":700,"height":1200},{"@type":"BreadcrumbList","@id":"https://chikenroad.net/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"chikenroad.net"}]},{"@type":"WebSite","@id":"https://chikenroad.net/#website","url":"https://chikenroad.net/","name":"Chicken Road","description":"Chicken Road Game","publisher":{"@id":"https://chikenroad.net/#organization"},"potentialAction":[{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://chikenroad.net/?s={search_term_string}"},"query-input":{"@type":"PropertyValueSpecification","valueRequired":true,"valueName":"search_term_string"}}],"inLanguage":"en-US"},{"@type":"Organization","@id":"https://chikenroad.net/#organization","name":"Chicken Road","url":"https://chikenroad.net/","logo":{"@type":"ImageObject","inLanguage":"en-US","@id":"https://chikenroad.net/#/schema/logo/image/","url":"https://chikenroad.net/wp-content/uploads/2025/04/game-logo.png","contentUrl":"https://chikenroad.net/wp-content/uploads/2025/04/game-logo.png","width":300,"height":146,"caption":"Chicken Road"},"image":{"@id":"https://chikenroad.net/#/schema/logo/image/"}}]}</script>
+	<!-- / Yoast SEO plugin. -->
+
+
+
+<link href='https://fonts.gstatic.com' crossorigin rel='preconnect' />
+<style id='wp-emoji-styles-inline-css' type='text/css'></style>
+
+<style id='wp-block-library-theme-inline-css' type='text/css'></style>
+<style id='global-styles-inline-css' type='text/css'></style>
+
+
+
+<style id='poka-css-vars-inline-css' type='text/css'></style>
+<style id='rocket-lazyload-inline-css' type='text/css'>
+.rll-youtube-player{position:relative;padding-bottom:56.23%;height:0;overflow:hidden;max-width:100%;}.rll-youtube-player:focus-within{outline: 2px solid currentColor;outline-offset: 5px;}.rll-youtube-player iframe{position:absolute;top:0;left:0;width:100%;height:100%;z-index:100;background:0 0}.rll-youtube-player img{bottom:0;display:block;left:0;margin:auto;max-width:100%;width:100%;position:absolute;right:0;top:0;border:none;height:auto;-webkit-transition:.4s all;-moz-transition:.4s all;transition:.4s all}.rll-youtube-player img:hover{-webkit-filter:brightness(75%)}.rll-youtube-player .play{height:100%;width:100%;left:0;top:0;position:absolute;background:var(--wpr-bg-47a3492d-8920-4b3f-8685-b755ae01f609) no-repeat center;background-color: transparent !important;cursor:pointer;border:none;}.wp-embed-responsive .wp-has-aspect-ratio .rll-youtube-player{position:absolute;padding-bottom:0;width:100%;height:100%;top:0;bottom:0;left:0;right:0}
+</style>
+<link rel="icon" href="https://chikenroad.net/wp-content/uploads/2025/05/cropped-chicken-favicon-32x32.webp" sizes="32x32" />
+<link rel="icon" href="https://chikenroad.net/wp-content/uploads/2025/05/cropped-chicken-favicon-192x192.webp" sizes="192x192" />
+<link rel="apple-touch-icon" href="https://chikenroad.net/wp-content/uploads/2025/05/cropped-chicken-favicon-180x180.webp" />
+<meta name="msapplication-TileImage" content="https://chikenroad.net/wp-content/uploads/2025/05/cropped-chicken-favicon-270x270.webp" />
+		<style type="text/css" id="wp-custom-css"></style>
+		<noscript><style id="rocket-lazyload-nojs-css">.rll-youtube-player, [data-lazy-src]{display:none !important;}</style></noscript>	<meta name="google-site-verification" content="KMuo071ZFDDne-k5M7HmBSA1HkImLfrFMJBiCKFZ3vQ" />
+<style id="rocket-lazyrender-inline-css">[data-wpr-lazyrender] {content-visibility: auto;}</style><style id="wpr-lazyload-bg-container"></style><style id="wpr-lazyload-bg-exclusion"></style>
+<noscript>
+<style id="wpr-lazyload-bg-nostyle">.rll-youtube-player .play{--wpr-bg-47a3492d-8920-4b3f-8685-b755ae01f609: url('https://chikenroad.net/wp-content/plugins/wp-rocket/assets/img/youtube.png');}</style>
+</noscript>
+<script type="application/javascript">const rocket_pairs = [{"selector":".rll-youtube-player .play","style":".rll-youtube-player .play{--wpr-bg-47a3492d-8920-4b3f-8685-b755ae01f609: url('https:\/\/chikenroad.net\/wp-content\/plugins\/wp-rocket\/assets\/img\/youtube.png');}","hash":"47a3492d-8920-4b3f-8685-b755ae01f609","url":"https:\/\/chikenroad.net\/wp-content\/plugins\/wp-rocket\/assets\/img\/youtube.png"}]; const rocket_excluded_pairs = [];</script><meta name="generator" content="WP Rocket 3.18" data-wpr-features="wpr_lazyload_css_bg_img wpr_remove_unused_css wpr_delay_js wpr_defer_js wpr_minify_js wpr_lazyload_images wpr_lazyload_iframes wpr_automatic_lazy_rendering wpr_oci wpr_image_dimensions wpr_minify_css wpr_desktop wpr_preload_links" /></head>
+<body class="home wp-singular page-template-default page page-id-2 wp-custom-logo wp-embed-responsive wp-theme-pokatheme body-show-breadcrumbs">
+<!--[if IE]>
+	<p class="browserupgrade">You are using an <strong>outdated</strong> browser. Please <a href="https://browsehappy.com/">upgrade your browser</a> to improve your experience and security.</p>
+<![endif]-->
+
+	<header >
+  <div  class="logo">
+    <a href="https://chikenroad.net">
+      <img width="300" height="146" src="https://chikenroad.net/wp-content/uploads/2025/04/game-logo.png" alt="Logo">
+    </a>
+  </div>
+
+  <div  class="language-selector">
+    <div  class="selected-language" onclick="toggleDropdown(this)">
+      <p>Chicken Road ▼</p>
+    </div>
+    <ul class="language-dropdown">
+      <li><img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%200%200'%3E%3C/svg%3E" alt="Italy" class="flag-icon" data-lazy-src="https://flagcdn.com/it.svg"><noscript><img src="https://flagcdn.com/it.svg" alt="Italy" class="flag-icon"></noscript><a href="https://chikenroad.net/it/"> Italiano</a></li>
+      <li><img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%200%200'%3E%3C/svg%3E" alt="UK" class="flag-icon" data-lazy-src="https://flagcdn.com/gb.svg"><noscript><img src="https://flagcdn.com/gb.svg" alt="UK" class="flag-icon"></noscript><a href="https://chikenroad.net/"> English</a></li>
+      <li><img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%200%200'%3E%3C/svg%3E" alt="Spain" class="flag-icon" data-lazy-src="https://flagcdn.com/es.svg"><noscript><img src="https://flagcdn.com/es.svg" alt="Spain" class="flag-icon"></noscript><a href="https://chikenroad.net/es/"> Español</a></li>
+      <li><img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%200%200'%3E%3C/svg%3E" alt="Turkey" class="flag-icon" data-lazy-src="https://flagcdn.com/tr.svg"><noscript><img src="https://flagcdn.com/tr.svg" alt="Turkey" class="flag-icon"></noscript><a href="https://chikenroad.net/tr/"> Turkey</a></li>
+      <li><img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%200%200'%3E%3C/svg%3E" alt="हिन्दी" class="flag-icon" data-lazy-src="https://flagcdn.com/in.svg"><noscript><img src="https://flagcdn.com/in.svg" alt="हिन्दी" class="flag-icon"></noscript><a href="https://chikenroad.net/hi/"> हिन्दी</a></li>
+		      <li><img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%200%200'%3E%3C/svg%3E" alt="France" class="flag-icon" data-lazy-src="https://flagcdn.com/fr.svg"><noscript><img src="https://flagcdn.com/fr.svg" alt="France" class="flag-icon"></noscript><a href="https://chikenroad.net/fr/"> France</a></li>
+		<li><img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%200%200'%3E%3C/svg%3E" alt="O'zbekiston" class="flag-icon" data-lazy-src="https://flagcdn.com/uz.svg"><noscript><img src="https://flagcdn.com/uz.svg" alt="O'zbekiston" class="flag-icon"></noscript><a href="https://chikenroad.net/uz/"> O'zbekiston</a></li>
+    </ul>
+  </div>
+
+  <div  class="header-menu">
+    <div  class="menu-dropdown" onclick="toggleDropdown(this)">
+      <p>Chicken Road 2 ▼</p>
+    </div>
+    <ul class="content-dropdown">
+      <li><img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%200%200'%3E%3C/svg%3E" alt="Italy" class="flag-icon" data-lazy-src="https://flagcdn.com/it.svg"><noscript><img src="https://flagcdn.com/it.svg" alt="Italy" class="flag-icon"></noscript><a href="https://chikenroad.net/it/chicken-road-2/"> Italiano</a></li>
+      <li><img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%200%200'%3E%3C/svg%3E" alt="UK" class="flag-icon" data-lazy-src="https://flagcdn.com/gb.svg"><noscript><img src="https://flagcdn.com/gb.svg" alt="UK" class="flag-icon"></noscript><a href="https://chikenroad.net/chicken-road-2/"> English</a></li>
+      <li><img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%200%200'%3E%3C/svg%3E" alt="Spain" class="flag-icon" data-lazy-src="https://flagcdn.com/es.svg"><noscript><img src="https://flagcdn.com/es.svg" alt="Spain" class="flag-icon"></noscript><a href="https://chikenroad.net/es/chicken-road-2/"> Español</a></li>
+      <li><img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%200%200'%3E%3C/svg%3E" alt="Turkey" class="flag-icon" data-lazy-src="https://flagcdn.com/tr.svg"><noscript><img src="https://flagcdn.com/tr.svg" alt="Turkey" class="flag-icon"></noscript><a href="https://chikenroad.net/tr/chicken-road-2/"> Turkey</a></li>
+      <li><img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%200%200'%3E%3C/svg%3E" alt="हिन्दी" class="flag-icon" data-lazy-src="https://flagcdn.com/in.svg"><noscript><img src="https://flagcdn.com/in.svg" alt="हिन्दी" class="flag-icon"></noscript><a href="https://chikenroad.net/hi/chicken-road-2/"> हिन्दी</a></li>
+		<li><img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%200%200'%3E%3C/svg%3E" alt="France" class="flag-icon" data-lazy-src="https://flagcdn.com/fr.svg"><noscript><img src="https://flagcdn.com/fr.svg" alt="France" class="flag-icon"></noscript><a href="https://chikenroad.net/fr/chicken-road-2/"> France</a></li>
+		<li><img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%200%200'%3E%3C/svg%3E" alt="O'zbekiston" class="flag-icon" data-lazy-src="https://flagcdn.com/uz.svg"><noscript><img src="https://flagcdn.com/uz.svg" alt="O'zbekiston" class="flag-icon"></noscript><a href="https://chikenroad.net/uz/chicken-road-2/"> O'zbekiston</a></li>
+    </ul>
+  </div>
+
+  <div  class="burger-menu" onclick="toggleMenu()">☰</div>
+
+  <div  id="mobile-menu" class="mobile-menu">
+    <!-- Дублікати для мобільного меню -->
+    <div  class="language-selector mobile-only">
+      <div class="selected-language" onclick="toggleDropdown(this)">
+         <p>Chicken Road ▼</p>
+      </div>
+    <ul class="language-dropdown">
+      <li><img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%200%200'%3E%3C/svg%3E" alt="Italy" class="flag-icon" data-lazy-src="https://flagcdn.com/it.svg"><noscript><img src="https://flagcdn.com/it.svg" alt="Italy" class="flag-icon"></noscript><a href="https://chikenroad.net/it/"> Italiano</a></li>
+      <li><img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%200%200'%3E%3C/svg%3E" alt="UK" class="flag-icon" data-lazy-src="https://flagcdn.com/gb.svg"><noscript><img src="https://flagcdn.com/gb.svg" alt="UK" class="flag-icon"></noscript><a href="https://chikenroad.net/"> English</a></li>
+      <li><img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%200%200'%3E%3C/svg%3E" alt="Spain" class="flag-icon" data-lazy-src="https://flagcdn.com/es.svg"><noscript><img src="https://flagcdn.com/es.svg" alt="Spain" class="flag-icon"></noscript><a href="https://chikenroad.net/es/"> Español</a></li>
+      <li><img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%200%200'%3E%3C/svg%3E" alt="Turkey" class="flag-icon" data-lazy-src="https://flagcdn.com/tr.svg"><noscript><img src="https://flagcdn.com/tr.svg" alt="Turkey" class="flag-icon"></noscript><a href="https://chikenroad.net/tr/"> Turkey</a></li>
+      <li><img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%200%200'%3E%3C/svg%3E" alt="हिन्दी" class="flag-icon" data-lazy-src="https://flagcdn.com/in.svg"><noscript><img src="https://flagcdn.com/in.svg" alt="हिन्दी" class="flag-icon"></noscript><a href="https://chikenroad.net/hi/"> हिन्दी</a></li>
+		      <li><img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%200%200'%3E%3C/svg%3E" alt="France" class="flag-icon" data-lazy-src="https://flagcdn.com/fr.svg"><noscript><img src="https://flagcdn.com/fr.svg" alt="France" class="flag-icon"></noscript><a href="https://chikenroad.net/fr/"> France</a></li>
+		<li><img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%200%200'%3E%3C/svg%3E" alt="O'zbekiston" class="flag-icon" data-lazy-src="https://flagcdn.com/uz.svg"><noscript><img src="https://flagcdn.com/uz.svg" alt="O'zbekiston" class="flag-icon"></noscript><a href="https://chikenroad.net/uz/"> O'zbekiston</a></li>
+    </ul>
+    </div>
+
+    <div  class="header-menu mobile-only">
+      <div class="menu-dropdown" onclick="toggleDropdown(this)">
+        <p>Chicken Road 2 ▼</p>
+      </div>
+    <ul class="content-dropdown">
+      <li><img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%200%200'%3E%3C/svg%3E" alt="Italy" class="flag-icon" data-lazy-src="https://flagcdn.com/it.svg"><noscript><img src="https://flagcdn.com/it.svg" alt="Italy" class="flag-icon"></noscript><a href="https://chikenroad.net/it/chicken-road-2/"> Italiano</a></li>
+      <li><img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%200%200'%3E%3C/svg%3E" alt="UK" class="flag-icon" data-lazy-src="https://flagcdn.com/gb.svg"><noscript><img src="https://flagcdn.com/gb.svg" alt="UK" class="flag-icon"></noscript><a href="https://chikenroad.net/chicken-road-2/"> English</a></li>
+      <li><img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%200%200'%3E%3C/svg%3E" alt="Spain" class="flag-icon" data-lazy-src="https://flagcdn.com/es.svg"><noscript><img src="https://flagcdn.com/es.svg" alt="Spain" class="flag-icon"></noscript><a href="https://chikenroad.net/es/chicken-road-2/"> Español</a></li>
+      <li><img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%200%200'%3E%3C/svg%3E" alt="Turkey" class="flag-icon" data-lazy-src="https://flagcdn.com/tr.svg"><noscript><img src="https://flagcdn.com/tr.svg" alt="Turkey" class="flag-icon"></noscript><a href="https://chikenroad.net/tr/chicken-road-2/"> Turkey</a></li>
+      <li><img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%200%200'%3E%3C/svg%3E" alt="हिन्दी" class="flag-icon" data-lazy-src="https://flagcdn.com/in.svg"><noscript><img src="https://flagcdn.com/in.svg" alt="हिन्दी" class="flag-icon"></noscript><a href="https://chikenroad.net/hi/chicken-road-2/"> हिन्दी</a></li>
+		<li><img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%200%200'%3E%3C/svg%3E" alt="France" class="flag-icon" data-lazy-src="https://flagcdn.com/fr.svg"><noscript><img src="https://flagcdn.com/fr.svg" alt="France" class="flag-icon"></noscript><a href="https://chikenroad.net/fr/chicken-road-2/"> France</a></li>
+		<li><img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%200%200'%3E%3C/svg%3E" alt="O'zbekiston" class="flag-icon" data-lazy-src="https://flagcdn.com/uz.svg"><noscript><img src="https://flagcdn.com/uz.svg" alt="O'zbekiston" class="flag-icon"></noscript><a href="https://chikenroad.net/uz/chicken-road-2/"> O'zbekiston</a></li>
+    </ul>
+    </div>
+  </div>
+</header>
+
+
+<script type="rocketlazyloadscript">
+function toggleMenu() {
+  var menu = document.getElementById('mobile-menu');
+  menu.classList.toggle('active');
+}
+
+function toggleDropdown(element) {
+  const dropdown = element.nextElementSibling;
+  if (dropdown) {
+    dropdown.style.display = dropdown.style.display === 'block' ? 'none' : 'block';
+  }
+}
+</script>
+
+
+
+	
+
+		<main  role="main" class="site-content wysiwyg-part wp-site-blocks post-2 page type-page status-publish hentry">
+			<div  class="chicken-road-container alignfull">
+  <div  class="chicken-road-inner">
+    <div class="text-content">
+      <h1>Play Chicken Road Slot</h1>
+      <p>Inout Games is excited to unveil our latest casino mini-game: Chicken Road. This fresh addition expands our lineup of exclusive titles and is now accessible through all partnered operators. Before diving into the action, we invite you to explore the game in detail on our official Chicken Road Casino website, where our team has prepared a complete introduction just for you. The game offers <strong>four difficulty levels</strong>, and the RTP (Return to Player) is <strong>98%</strong>.</p>
+      <div class="button-group">
+        
+        <a href="https://u.pcloud.link/publink/show?code=XZzGbD5ZVMXzPjRKPG7i3WpnL4GsuhVOQc3k" class="btn-filled" target="_blank" rel="noopener">PLAY NOW</a>
+
+      </div>
+    </div>
+    <div class="image-content">
+      <img fetchpriority="high" width="1024" height="1024" decoding="async" src="https://chikenroad.net/wp-content/uploads/2025/05/chicken-baner.png" alt="Chicken Road Game by Inout Games" />
+    </div>
+
+    <!-- Модальне вікно -->
+    <div id="demoModal" class="demo-modal">
+      <div class="demo-modal-content">
+        <span class="close-btn">&times;</span>
+        <div class="iframe-wrapper">
+          <iframe id="demoIframe" width="100%" height="500" frameborder="0"></iframe>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<style></style>
+
+<script type="rocketlazyloadscript">
+document.addEventListener("DOMContentLoaded", function () {
+  const demoModal = document.getElementById("demoModal");
+  const demoIframe = document.getElementById("demoIframe");
+  const playDemoBtn = document.getElementById("playDemo");
+  const closeModalBtn = document.querySelector(".close-btn");
+
+  const demoUrl = "https://demo.inout.games/games-view/games/game/?authToken=59a6c0bc-a079-7321-cc6c-1f12e2c1f744&operatorId=ee2013ed-e1f0-4d6e-97d2-f36619e2eb52&gameMode=chicken-road&isDemo=MTc0NTkzOTE4NDIyNQ%3D%3D&currency=USD&lang=en";
+
+  playDemoBtn.addEventListener("click", function () {
+    demoIframe.src = demoUrl; // Додаємо src динамічно
+    demoModal.style.display = "flex";
+  });
+
+  closeModalBtn.addEventListener("click", function () {
+    demoModal.style.display = "none";
+    demoIframe.src = ""; // Очищаємо iframe при закритті
+  });
+
+  window.addEventListener("click", function (event) {
+    if (event.target === demoModal) {
+      demoModal.style.display = "none";
+      demoIframe.src = "";
+    }
+  });
+});
+</script>
+
+
+
+<p></br></p>
+
+
+
+<p>&nbsp;</p>
+
+
+
+<div  class="wp-block-columns is-layout-flex wp-container-core-columns-is-layout-28f84493 wp-block-columns-is-layout-flex">
+<div  class="wp-block-column is-layout-flow wp-block-column-is-layout-flow">
+<div  class="wp-block-columns is-layout-flex wp-container-core-columns-is-layout-28f84493 wp-block-columns-is-layout-flex">
+<div  class="wp-block-column is-layout-flow wp-block-column-is-layout-flow">
+<h2 class="wp-block-heading has-text-align-center">The Main Game Information</h2>
+
+
+
+<p>Prepare for an exhilarating experience with Chicken Road Casino, launching on April 4, 2024! With a €0.01 minimum bet and a €200 maximum bet, this high-volatility game offers thrilling risk and reward. Boasting an impressive 98% RTP and a €20,000 max win, it caters to all skill levels with Easy, Medium, Hard, and Hardcore difficulty modes.</p>
+
+
+
+<figure class="wp-block-table"><table class="has-fixed-layout"><tbody><tr><td>📅 Release Date</td><td>April 4, 2024</td></tr><tr><td>🟢 Minimum Bet</td><td>€0.01</td></tr><tr><td>🔴 Maximum Bet</td><td>€200</td></tr><tr><td>🏆 Maximum Win</td><td>€20,000</td></tr><tr><td>🚀 Volatility</td><td>High</td></tr><tr><td>📈 RTP</td><td>98%</td></tr><tr><td>🚀🔥 Difficulty level in a Game</td><td>Eazy, Medium, Hard, Hardcore</td></tr></tbody></table></figure>
+</div>
+
+
+
+<div  class="wp-block-column is-layout-flow wp-block-column-is-layout-flow">
+<figure class="wp-block-image aligncenter size-large is-resized"><img fetchpriority="high" decoding="async" width="597" height="1024" src="https://chikenroad.net/wp-content/uploads/2025/05/mobile-fon-597x1024.png" alt="" class="wp-image-3122" style="width:auto;height:550px" srcset="https://chikenroad.net/wp-content/uploads/2025/05/mobile-fon-597x1024.png 597w, https://chikenroad.net/wp-content/uploads/2025/05/mobile-fon-175x300.png 175w, https://chikenroad.net/wp-content/uploads/2025/05/mobile-fon-110x189.png 110w, https://chikenroad.net/wp-content/uploads/2025/05/mobile-fon-575x986.png 575w, https://chikenroad.net/wp-content/uploads/2025/05/mobile-fon.png 700w" sizes="(max-width: 597px) 100vw, 597px" /></figure>
+</div>
+</div>
+</div>
+</div>
+
+
+
+<p></p>
+
+
+
+<hr class="wp-block-separator aligncenter has-alpha-channel-opacity is-style-wide" style="margin-top:var(--wp--preset--spacing--30);margin-bottom:var(--wp--preset--spacing--30)"/>
+
+
+<p></br></p>
+
+
+
+<h2 class="wp-block-heading">What is Chicken Road Gambling Game?</h2>
+
+
+
+<p>Chicken Road Gambling Game is a gambling game that combines a bright cartoon style, beautiful visuals that keep you in suspense every second. The main character is a brave bird who sets off on a dangerous journey through an unpredictable and difficult road, full of traps and surprises. His goal is to find a mystical golden egg that will bring the user a win . The game is built on the principle of crash mechanics, where the player decides when to stop to collect the winnings before the hero gets trapped. That is, you control the game, but who knows when the bird will be unlucky.</p>
+
+
+<p></br></p>
+
+
+
+<p class="has-text-align-center"><a class="glow-button" href="/go/reg/">Play Now!</a></p>
+
+
+
+<h3 class="wp-block-heading">Game Background and Storyline</h3>
+
+
+
+<p>Chicken Road Gambling Game is set in a vibrant yet suspenseful environment, where players guide a plucky chicken through a series of challenging decisions. The setting is a dimly lit corridor with multiple lanes, each marked by multiplier values such as 1.02x, 1.06x, and so on. The goal is to help the chicken cross safely by choosing the right path, avoiding hidden traps that could end the round abruptly.</p>
+
+
+<style></style>
+
+<div  class="shortcode-container">
+    <div  class="shortcode-image">
+        <img width="200" height="200" decoding="async" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20200%20200'%3E%3C/svg%3E" alt="Chicken Character" data-lazy-src="https://chikenroad.net/wp-content/uploads/2025/02/page-1.png"><noscript><img width="200" height="200" decoding="async" src="https://chikenroad.net/wp-content/uploads/2025/02/page-1.png" alt="Chicken Character"></noscript>
+    </div>
+    <div  class="shortcode-text">
+        <h3>Chicken Character</h3>
+        <p>The brave chicken, shown peeking nervously from the starting gate, adds charm and personality to the game. Its expressive features make the gameplay feel more engaging and interactive.</p>
+    </div>
+</div>
+
+<div  class="shortcode-container">
+    <div  class="shortcode-image">
+        <img width="200" height="200" decoding="async" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20200%20200'%3E%3C/svg%3E" alt="Lanes and Multipliers" data-lazy-src="https://chikenroad.net/wp-content/uploads/2025/02/page-2.png"><noscript><img width="200" height="200" decoding="async" src="https://chikenroad.net/wp-content/uploads/2025/02/page-2.png" alt="Lanes and Multipliers"></noscript>
+    </div>
+    <div  class="shortcode-text">
+        <h3>Lanes and Multipliers</h3>
+        <p>Each lane represents a different multiplier, promising incremental rewards. Players must strategize and decide whether to take a risk for higher multipliers or play it safe with smaller rewards. However, hidden flames behind some gates signal danger, where a wrong decision leads to losing the round.</p>
+    </div>
+</div>
+
+<div  class="shortcode-container">
+    <div  class="shortcode-image">
+        <img width="200" height="200" decoding="async" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20200%20200'%3E%3C/svg%3E" alt="Difficulty Settings" data-lazy-src="https://chikenroad.net/wp-content/uploads/2025/02/page-3.png"><noscript><img width="200" height="200" decoding="async" src="https://chikenroad.net/wp-content/uploads/2025/02/page-3.png" alt="Difficulty Settings"></noscript>
+    </div>
+    <div  class="shortcode-text">
+        <h3>Difficulty Settings</h3>
+        <p>At the bottom, players can toggle between difficulty levels: Easy, Medium, Hard, and Hardcore. The chances of collision increase with higher difficulty levels, adding to the thrill of the game. This adjustable mechanic caters to both casual players and high-risk takers.</p>
+    </div>
+</div>
+
+
+
+
+<h2 class="wp-block-heading">Game Features</h2>
+
+
+
+<div class="wp-block-columns is-layout-flex wp-container-core-columns-is-layout-28f84493 wp-block-columns-is-layout-flex">
+<div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow">
+<p>Prepare yourself for a gaming experience that’s anything but ordinary. Chicken Road Gambling Game blends nerve-wracking anticipation with the promise of massive payouts, keeping you hooked from the first decision to the last. Every choice matters—will you play it safe or dare to chase the biggest rewards?Here are the details of the risk levels on Chicken Road:</p>
+
+
+<style></style><div class="styled-numbered-list"><div class="styled-list-item">
+                        <div class="list-number">1</div>
+                        <div class="list-text">Easy Difficulty: x1.02 to x24.5, 24 levels;</div>
+                    </div><div class="styled-list-item">
+                        <div class="list-number">2</div>
+                        <div class="list-text">Medium Difficulty: x1.11 to Max Payout, 22 levels;</div>
+                    </div><div class="styled-list-item">
+                        <div class="list-number">3</div>
+                        <div class="list-text">Hard Difficulty: x1.22 to Max Payout, 20 levels;</div>
+                    </div><div class="styled-list-item">
+                        <div class="list-number">4</div>
+                        <div class="list-text">Hardcore Difficulty: x1.63 to Max Payout, 15 levels.</div>
+                    </div></div>
+</div>
+
+
+
+<div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow">
+<figure class="wp-block-image aligncenter size-full"><img decoding="async" width="1024" height="544" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201024%20544'%3E%3C/svg%3E" alt="" class="wp-image-3166" data-lazy-srcset="https://chikenroad.net/wp-content/uploads/2025/05/image-for-site.png 1024w, https://chikenroad.net/wp-content/uploads/2025/05/image-for-site-300x159.png 300w, https://chikenroad.net/wp-content/uploads/2025/05/image-for-site-768x408.png 768w, https://chikenroad.net/wp-content/uploads/2025/05/image-for-site-110x58.png 110w, https://chikenroad.net/wp-content/uploads/2025/05/image-for-site-575x305.png 575w" data-lazy-sizes="(max-width: 1024px) 100vw, 1024px" data-lazy-src="https://chikenroad.net/wp-content/uploads/2025/05/image-for-site.png" /><noscript><img decoding="async" width="1024" height="544" src="https://chikenroad.net/wp-content/uploads/2025/05/image-for-site.png" alt="" class="wp-image-3166" srcset="https://chikenroad.net/wp-content/uploads/2025/05/image-for-site.png 1024w, https://chikenroad.net/wp-content/uploads/2025/05/image-for-site-300x159.png 300w, https://chikenroad.net/wp-content/uploads/2025/05/image-for-site-768x408.png 768w, https://chikenroad.net/wp-content/uploads/2025/05/image-for-site-110x58.png 110w, https://chikenroad.net/wp-content/uploads/2025/05/image-for-site-575x305.png 575w" sizes="(max-width: 1024px) 100vw, 1024px" /></noscript></figure>
+
+
+
+<p></p>
+
+
+
+<p class="has-text-align-center"><a class="glow-button" href="/go/reg/">Play Now!</a></p>
+</div>
+</div>
+
+
+<p></br></p>
+
+
+
+<h3 class="wp-block-heading">High-Volatility Action with Big Rewards</h3>
+
+
+
+<p>High-volatility means the game is like a big adventure—you might not win every time, but when you do, the rewards are huge! It’s like waiting for a rare treasure chest instead of lots of small coins. This makes the game exciting and fair because big wins feel super special!</p>
+
+
+
+<h3 class="wp-block-heading">Flexible Betting Options: From €0.01 to €200</h3>
+
+
+
+<p>For your convenience, we will add a table with the range of bets, all in the table below:</p>
+
+
+
+<figure class="wp-block-table"><table class="has-fixed-layout"><tbody><tr><td>🔥 Min. Bet</td><td>€0.01</td></tr><tr><td>🔥 Max. Bet</td><td>€200</td></tr><tr><td>🔥 Max. Win</td><td>€20,000</td></tr></tbody></table></figure>
+
+
+
+<h2 class="wp-block-heading">Bonuses for Chicken Road Players</h2>
+
+
+
+<p>We’ve implemented an impressive 98% RTP for Chicken Road, ensuring players enjoy frequent wins. With flexible betting options ranging from €0.01 to €200 per game, there’s even a chance to snag a colossal jackpot of €20,000 in a single round. These perks are designed to delight the loyal fans of Inout Games!</p>
+
+
+<p></br></p>
+
+
+
+<p class="has-text-align-center"><a class="glow-button" href="/go/reg/">Get Bonus!</a></p>
+
+
+
+<h2 class="wp-block-heading">Why did the chicken cross the road in the game?</h2>
+
+
+
+<p>The choice of a chicken crossing the road as the central theme of Chicken Road isn’t just random—it’s a clever, fun, and culturally resonant decision by the developers. Here’s why:</p>
+
+
+
+<ul class="wp-block-list">
+<li>Universally Recognizable Joke</li>
+</ul>
+
+
+
+<p>The phrase “Why did the chicken cross the road?” is a classic riddle known worldwide. It’s lighthearted and instantly familiar, making it the perfect inspiration for a game meant to entertain.</p>
+
+
+
+<ul class="wp-block-list">
+<li>Icon of Hazard</li>
+</ul>
+
+
+
+<p>A chicken crossing a dangerous road captures the essence of the game’s thrill—taking risks to reach the other side for a potential big reward. This mirrors the high-stakes excitement of gambling.</p>
+
+
+
+<ul class="wp-block-list">
+<li>Playful and Relatable Mascot</li>
+</ul>
+
+
+
+<p>Chickens are often seen as comical and endearing characters. Choosing a chicken gives the game a whimsical, non-threatening vibe, making it approachable for a broad audience.</p>
+
+
+
+<ul class="wp-block-list">
+<li>Road as a Challenge Metaphor</li>
+</ul>
+
+
+
+<p>The road represents a series of escalating challenges players must navigate. This aligns with the game’s mechanics, where players must decide how far to push their luck.</p>
+
+
+<div  class="reviews-section alignfull">
+  <h2>Players' Reviews</h2>
+  <button class="write-review-btn">📝 WRITE A REVIEW</button>
+
+  <div  class="reviews-grid">
+    <div class="review-card">
+      <div class="review-header">
+        <strong>Andrew</strong>
+        <span class="source">Pin-Up | 16.04.2025</span>
+      </div>
+      <div class="stars">⭐⭐⭐☆☆</div>
+      <p>Pin-Up did a great job adding this game, but the odds aren’t as good as advertised. Even on Easy mode, I lose too quickly.</p>
+    </div>
+    <div class="review-card">
+      <div class="review-header">
+        <strong>Jacob</strong>
+        <span class="source">Pin-Up | 16.04.2025</span>
+      </div>
+      <div class="stars">⭐⭐⭐⭐☆</div>
+      <p>I just love the gameplay! It’s not like staring at a boring graph—you actually play, just like old-school arcade games!</p>
+    </div>
+    <!-- Add more reviews as needed -->
+  </div>
+</div>
+
+<!-- Modal -->
+<div  class="modal alignfull" id="reviewModal">
+  <div  class="modal-content">
+    <span class="close">&times;</span>
+    <h3>Write Your Review</h3>
+    <form id="reviewForm">
+      <div class="form-group">
+        <label>Name</label>
+        <input type="text" placeholder="Your Name or Nickname" required />
+      </div>
+      <div class="form-group">
+        <label>Casino</label>
+        <input type="text" placeholder="Your Casino" required />
+      </div>
+      <div class="form-group full-width">
+        <label>Review (min 100 characters)</label>
+        <textarea placeholder="Share your impressions" minlength="100" required></textarea>
+        <small class="char-count">0 characters (100 more needed)</small>
+      </div>
+      <button type="submit" class="add-review-btn">ADD REVIEW</button>
+    </form>
+  </div>
+</div>
+<style></style>	
+
+<script type="rocketlazyloadscript">
+  const modal = document.getElementById('reviewModal');
+  const openBtn = document.querySelector('.write-review-btn');
+  const closeBtn = document.querySelector('.close');
+  const form = document.getElementById('reviewForm');
+  const textarea = form.querySelector('textarea');
+  const counter = form.querySelector('.char-count');
+
+  openBtn.addEventListener('click', () => {
+    modal.style.display = 'flex';
+  });
+
+  closeBtn.addEventListener('click', () => {
+    modal.style.display = 'none';
+  });
+
+  form.addEventListener('submit', (e) => {
+    e.preventDefault();
+    modal.style.display = 'none'; // Close on submit (no backend)
+  });
+
+  textarea.addEventListener('input', () => {
+    const len = textarea.value.length;
+    const remaining = 100 - len;
+    counter.textContent = `${len} characters (${remaining > 0 ? remaining + ' more needed' : 'OK'})`;
+    counter.style.color = remaining > 0 ? '#f87171' : '#10b981';
+  });
+
+  // Optional: close on outside click
+  window.onclick = function(e) {
+    if (e.target === modal) {
+      modal.style.display = "none";
+    }
+  };
+</script>
+
+
+
+
+<h2 class="wp-block-heading">Play Game in Casino for Cash</h2>
+
+
+
+<p>You can enjoy Chicken Road for real cash prizes by simply clicking the designated &#8220;Play for Cash&#8221; button on our page. If you prefer to try it out first, a Chicken Road demo version is also available, allowing you to explore the game mechanic.</p>
+
+
+
+<p class="has-text-align-center"><a class="glow-button" href="/go/reg/">Play Now!</a></p>
+
+
+
+<h2 class="wp-block-heading">Chicken Road: Creators of Online Casino Games</h2>
+
+
+
+<p>IOGr BV, the company that owns the Inout Games brand, recently received an eGaming license from Curacao, allowing them to operate and enter numerous markets. Chicken Road was one of the first big wins and helped popularize the collection around the world! In conclusion, the game is safe and is actively spreading across the network.</p>
+		</main>
+		
+<footer data-wpr-lazyrender="1" class="footer">
+  <div  class="footer-columns">
+    <div  class="footer-column">
+      <h4>Products</h4>
+      <ul>
+        <li><a href="#">Chicken Road Slot</a></li>
+        <li><a href="#">Live Casino</a></li>
+        <li><a href="#">Sports</a></li>
+        <li><a href="#">Promotions</a></li>
+        <li><a href="#">Tournaments</a></li>
+      </ul>
+    </div>
+    <div  class="footer-column">
+      <h4>Company</h4>
+      <ul>
+        <li><a href="#">About Us</a></li>
+        <li><a href="#">Careers</a></li>
+        <li><a href="#">Blog</a></li>
+        <li><a href="#">Affiliates</a></li>
+        <li><a href="#">Press</a></li>
+      </ul>
+    </div>
+    <div  class="footer-column">
+      <h4>Support</h4>
+      <ul>
+        <li><a href="#">Help Center</a></li>
+        <li><a href="#">Contact</a></li>
+        <li><a href="#">Security</a></li>
+        <li><a href="#">Responsible Gaming</a></li>
+        <li><a href="#">FAQ</a></li>
+      </ul>
+    </div>
+    <div  class="footer-column">
+      <h4>Legal</h4>
+      <ul>
+        <li><a href="#">Terms & Conditions</a></li>
+        <li><a href="#">Privacy Policy</a></li>
+        <li><a href="#">Licenses</a></li>
+        <li><a href="#">AML Policy</a></li>
+        <li><a href="#">Cookie Settings</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div  class="footer-bottom">
+    <img width="300" height="146" src="https://chikenroad.net/wp-content/uploads/2025/04/game-logo.png" alt="Chicken Road Slot Logo" class="footer-logo" />
+    <p class="footer-text">
+      Chicken Road Slot is a game developed by InOut Games. InOut Games is a brand name of InOut Entertainment B.V, Reg No 157205, having its registered address at Korporaalweg 10, Curacao, licensed to conduct online gaming operations by the Government of Curacao under license OGL/2024/687/0427. InOut Entertainment Ltd, Reg No HE421735, having its registered address at Voukourestiou, 25, Neptune House, 1st Floor, Flat/Office11, Zakaki, 3045, Limassol, Cyprus is a company of the InOut Games group that acts as a paying and operational agent on behalf of InOut Entertainment B.V. 18+ to play.    </p>
+	<img width="565" height="442" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20565%20442'%3E%3C/svg%3E" alt="Chicken Road Game Logo" class="footer-logo-right" data-lazy-src="https://chikenroad.net/wp-content/uploads/2025/05/footer-logo-im.png" /><noscript><img width="565" height="442" src="https://chikenroad.net/wp-content/uploads/2025/05/footer-logo-im.png" alt="Chicken Road Game Logo" class="footer-logo-right" /></noscript>
+
+  </div>
+</footer>
+
+
+<script type="speculationrules">
+{"prefetch":[{"source":"document","where":{"and":[{"href_matches":"\/*"},{"not":{"href_matches":["\/wp-*.php","\/wp-admin\/*","\/wp-content\/uploads\/*","\/wp-content\/*","\/wp-content\/plugins\/*","\/wp-content\/themes\/pokatheme\/*","\/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
+</script>
+<style id='core-block-supports-inline-css' type='text/css'>
+.wp-container-core-columns-is-layout-28f84493{flex-wrap:nowrap;}
+</style>
+<script type="rocketlazyloadscript" data-rocket-type="text/javascript" id="pll_cookie_script-js-after">
+/* <![CDATA[ */
+(function() {
+				var expirationDate = new Date();
+				expirationDate.setTime( expirationDate.getTime() + 31536000 * 1000 );
+				document.cookie = "pll_language=en; expires=" + expirationDate.toUTCString() + "; path=/; secure; SameSite=Lax";
+			}());
+/* ]]> */
+</script>
+<script type="rocketlazyloadscript" data-rocket-type="text/javascript" id="rocket-browser-checker-js-after">
+/* <![CDATA[ */
+"use strict";var _createClass=function(){function defineProperties(target,props){for(var i=0;i<props.length;i++){var descriptor=props[i];descriptor.enumerable=descriptor.enumerable||!1,descriptor.configurable=!0,"value"in descriptor&&(descriptor.writable=!0),Object.defineProperty(target,descriptor.key,descriptor)}}return function(Constructor,protoProps,staticProps){return protoProps&&defineProperties(Constructor.prototype,protoProps),staticProps&&defineProperties(Constructor,staticProps),Constructor}}();function _classCallCheck(instance,Constructor){if(!(instance instanceof Constructor))throw new TypeError("Cannot call a class as a function")}var RocketBrowserCompatibilityChecker=function(){function RocketBrowserCompatibilityChecker(options){_classCallCheck(this,RocketBrowserCompatibilityChecker),this.passiveSupported=!1,this._checkPassiveOption(this),this.options=!!this.passiveSupported&&options}return _createClass(RocketBrowserCompatibilityChecker,[{key:"_checkPassiveOption",value:function(self){try{var options={get passive(){return!(self.passiveSupported=!0)}};window.addEventListener("test",null,options),window.removeEventListener("test",null,options)}catch(err){self.passiveSupported=!1}}},{key:"initRequestIdleCallback",value:function(){!1 in window&&(window.requestIdleCallback=function(cb){var start=Date.now();return setTimeout(function(){cb({didTimeout:!1,timeRemaining:function(){return Math.max(0,50-(Date.now()-start))}})},1)}),!1 in window&&(window.cancelIdleCallback=function(id){return clearTimeout(id)})}},{key:"isDataSaverModeOn",value:function(){return"connection"in navigator&&!0===navigator.connection.saveData}},{key:"supportsLinkPrefetch",value:function(){var elem=document.createElement("link");return elem.relList&&elem.relList.supports&&elem.relList.supports("prefetch")&&window.IntersectionObserver&&"isIntersecting"in IntersectionObserverEntry.prototype}},{key:"isSlowConnection",value:function(){return"connection"in navigator&&"effectiveType"in navigator.connection&&("2g"===navigator.connection.effectiveType||"slow-2g"===navigator.connection.effectiveType)}}]),RocketBrowserCompatibilityChecker}();
+/* ]]> */
+</script>
+<script type="text/javascript" id="rocket-preload-links-js-extra">
+/* <![CDATA[ */
+var RocketPreloadLinksConfig = {"excludeUris":"\/(?:.+\/)?feed(?:\/(?:.+\/?)?)?$|\/(?:.+\/)?embed\/|\/(index.php\/)?(.*)wp-json(\/.*|$)|\/refer\/|\/go\/|\/recommend\/|\/recommends\/","usesTrailingSlash":"1","imageExt":"jpg|jpeg|gif|png|tiff|bmp|webp|avif|pdf|doc|docx|xls|xlsx|php","fileExt":"jpg|jpeg|gif|png|tiff|bmp|webp|avif|pdf|doc|docx|xls|xlsx|php|html|htm","siteUrl":"https:\/\/chikenroad.net","onHoverDelay":"100","rateThrottle":"3"};
+/* ]]> */
+</script>
+<script type="rocketlazyloadscript" data-rocket-type="text/javascript" id="rocket-preload-links-js-after">
+/* <![CDATA[ */
+(function() {
+"use strict";var r="function"==typeof Symbol&&"symbol"==typeof Symbol.iterator?function(e){return typeof e}:function(e){return e&&"function"==typeof Symbol&&e.constructor===Symbol&&e!==Symbol.prototype?"symbol":typeof e},e=function(){function i(e,t){for(var n=0;n<t.length;n++){var i=t[n];i.enumerable=i.enumerable||!1,i.configurable=!0,"value"in i&&(i.writable=!0),Object.defineProperty(e,i.key,i)}}return function(e,t,n){return t&&i(e.prototype,t),n&&i(e,n),e}}();function i(e,t){if(!(e instanceof t))throw new TypeError("Cannot call a class as a function")}var t=function(){function n(e,t){i(this,n),this.browser=e,this.config=t,this.options=this.browser.options,this.prefetched=new Set,this.eventTime=null,this.threshold=1111,this.numOnHover=0}return e(n,[{key:"init",value:function(){!this.browser.supportsLinkPrefetch()||this.browser.isDataSaverModeOn()||this.browser.isSlowConnection()||(this.regex={excludeUris:RegExp(this.config.excludeUris,"i"),images:RegExp(".("+this.config.imageExt+")$","i"),fileExt:RegExp(".("+this.config.fileExt+")$","i")},this._initListeners(this))}},{key:"_initListeners",value:function(e){-1<this.config.onHoverDelay&&document.addEventListener("mouseover",e.listener.bind(e),e.listenerOptions),document.addEventListener("mousedown",e.listener.bind(e),e.listenerOptions),document.addEventListener("touchstart",e.listener.bind(e),e.listenerOptions)}},{key:"listener",value:function(e){var t=e.target.closest("a"),n=this._prepareUrl(t);if(null!==n)switch(e.type){case"mousedown":case"touchstart":this._addPrefetchLink(n);break;case"mouseover":this._earlyPrefetch(t,n,"mouseout")}}},{key:"_earlyPrefetch",value:function(t,e,n){var i=this,r=setTimeout(function(){if(r=null,0===i.numOnHover)setTimeout(function(){return i.numOnHover=0},1e3);else if(i.numOnHover>i.config.rateThrottle)return;i.numOnHover++,i._addPrefetchLink(e)},this.config.onHoverDelay);t.addEventListener(n,function e(){t.removeEventListener(n,e,{passive:!0}),null!==r&&(clearTimeout(r),r=null)},{passive:!0})}},{key:"_addPrefetchLink",value:function(i){return this.prefetched.add(i.href),new Promise(function(e,t){var n=document.createElement("link");n.rel="prefetch",n.href=i.href,n.onload=e,n.onerror=t,document.head.appendChild(n)}).catch(function(){})}},{key:"_prepareUrl",value:function(e){if(null===e||"object"!==(void 0===e?"undefined":r(e))||!1 in e||-1===["http:","https:"].indexOf(e.protocol))return null;var t=e.href.substring(0,this.config.siteUrl.length),n=this._getPathname(e.href,t),i={original:e.href,protocol:e.protocol,origin:t,pathname:n,href:t+n};return this._isLinkOk(i)?i:null}},{key:"_getPathname",value:function(e,t){var n=t?e.substring(this.config.siteUrl.length):e;return n.startsWith("/")||(n="/"+n),this._shouldAddTrailingSlash(n)?n+"/":n}},{key:"_shouldAddTrailingSlash",value:function(e){return this.config.usesTrailingSlash&&!e.endsWith("/")&&!this.regex.fileExt.test(e)}},{key:"_isLinkOk",value:function(e){return null!==e&&"object"===(void 0===e?"undefined":r(e))&&(!this.prefetched.has(e.href)&&e.origin===this.config.siteUrl&&-1===e.href.indexOf("?")&&-1===e.href.indexOf("#")&&!this.regex.excludeUris.test(e.href)&&!this.regex.images.test(e.href))}}],[{key:"run",value:function(){"undefined"!=typeof RocketPreloadLinksConfig&&new n(new RocketBrowserCompatibilityChecker({capture:!0,passive:!0}),RocketPreloadLinksConfig).init()}}]),n}();t.run();
+}());
+/* ]]> */
+</script>
+<script type="text/javascript" id="rocket_lazyload_css-js-extra">
+/* <![CDATA[ */
+var rocket_lazyload_css_data = {"threshold":"300"};
+/* ]]> */
+</script>
+<script type="text/javascript" id="rocket_lazyload_css-js-after">
+/* <![CDATA[ */
+!function o(n,c,a){function u(t,e){if(!c[t]){if(!n[t]){var r="function"==typeof require&&require;if(!e&&r)return r(t,!0);if(s)return s(t,!0);throw(e=new Error("Cannot find module '"+t+"'")).code="MODULE_NOT_FOUND",e}r=c[t]={exports:{}},n[t][0].call(r.exports,function(e){return u(n[t][1][e]||e)},r,r.exports,o,n,c,a)}return c[t].exports}for(var s="function"==typeof require&&require,e=0;e<a.length;e++)u(a[e]);return u}({1:[function(e,t,r){"use strict";{const c="undefined"==typeof rocket_pairs?[]:rocket_pairs,a=(("undefined"==typeof rocket_excluded_pairs?[]:rocket_excluded_pairs).map(t=>{var e=t.selector;document.querySelectorAll(e).forEach(e=>{e.setAttribute("data-rocket-lazy-bg-"+t.hash,"excluded")})}),document.querySelector("#wpr-lazyload-bg-container"));var o=rocket_lazyload_css_data.threshold||300;const u=new IntersectionObserver(e=>{e.forEach(t=>{t.isIntersecting&&c.filter(e=>t.target.matches(e.selector)).map(t=>{var e;t&&((e=document.createElement("style")).textContent=t.style,a.insertAdjacentElement("afterend",e),t.elements.forEach(e=>{u.unobserve(e),e.setAttribute("data-rocket-lazy-bg-"+t.hash,"loaded")}))})})},{rootMargin:o+"px"});function n(){0<(0<arguments.length&&void 0!==arguments[0]?arguments[0]:[]).length&&c.forEach(t=>{try{document.querySelectorAll(t.selector).forEach(e=>{"loaded"!==e.getAttribute("data-rocket-lazy-bg-"+t.hash)&&"excluded"!==e.getAttribute("data-rocket-lazy-bg-"+t.hash)&&(u.observe(e),(t.elements||=[]).push(e))})}catch(e){console.error(e)}})}n(),function(){const r=window.MutationObserver;return function(e,t){if(e&&1===e.nodeType)return(t=new r(t)).observe(e,{attributes:!0,childList:!0,subtree:!0}),t}}()(document.querySelector("body"),n)}},{}]},{},[1]);
+/* ]]> */
+</script>
+<script type="rocketlazyloadscript" data-rocket-type="text/javascript" data-rocket-src="https://chikenroad.net/wp-includes/js/jquery/jquery.min.js?ver=3.7.1" id="jquery-core-js" data-rocket-defer defer></script>
+<script type="rocketlazyloadscript" data-minify="1" data-rocket-type="text/javascript" data-rocket-src="https://chikenroad.net/wp-content/cache/min/1/wp-content/themes/pokatheme/assets/public/js/vendor.js?ver=1748850446" id="poka-vendor-js" data-rocket-defer defer></script>
+<script type="text/javascript" id="poka-app-js-extra">
+/* <![CDATA[ */
+var ajax_var = {"ajaxurl":"https:\/\/chikenroad.net\/wp-admin\/admin-ajax.php","nonce":"e652ba4347"};
+var siteurl = {"siteurl":"https:\/\/chikenroad.net\/wp-content\/themes\/pokatheme"};
+/* ]]> */
+</script>
+<script type="rocketlazyloadscript" data-minify="1" data-rocket-type="text/javascript" data-rocket-src="https://chikenroad.net/wp-content/cache/min/1/wp-content/themes/pokatheme/assets/public/js/app.js?ver=1748850447" id="poka-app-js" data-rocket-defer defer></script>
+<script>window.lazyLoadOptions=[{elements_selector:"img[data-lazy-src],.rocket-lazyload,iframe[data-lazy-src]",data_src:"lazy-src",data_srcset:"lazy-srcset",data_sizes:"lazy-sizes",class_loading:"lazyloading",class_loaded:"lazyloaded",threshold:300,callback_loaded:function(element){if(element.tagName==="IFRAME"&&element.dataset.rocketLazyload=="fitvidscompatible"){if(element.classList.contains("lazyloaded")){if(typeof window.jQuery!="undefined"){if(jQuery.fn.fitVids){jQuery(element).parent().fitVids()}}}}}},{elements_selector:".rocket-lazyload",data_src:"lazy-src",data_srcset:"lazy-srcset",data_sizes:"lazy-sizes",class_loading:"lazyloading",class_loaded:"lazyloaded",threshold:300,}];window.addEventListener('LazyLoad::Initialized',function(e){var lazyLoadInstance=e.detail.instance;if(window.MutationObserver){var observer=new MutationObserver(function(mutations){var image_count=0;var iframe_count=0;var rocketlazy_count=0;mutations.forEach(function(mutation){for(var i=0;i<mutation.addedNodes.length;i++){if(typeof mutation.addedNodes[i].getElementsByTagName!=='function'){continue}
+if(typeof mutation.addedNodes[i].getElementsByClassName!=='function'){continue}
+images=mutation.addedNodes[i].getElementsByTagName('img');is_image=mutation.addedNodes[i].tagName=="IMG";iframes=mutation.addedNodes[i].getElementsByTagName('iframe');is_iframe=mutation.addedNodes[i].tagName=="IFRAME";rocket_lazy=mutation.addedNodes[i].getElementsByClassName('rocket-lazyload');image_count+=images.length;iframe_count+=iframes.length;rocketlazy_count+=rocket_lazy.length;if(is_image){image_count+=1}
+if(is_iframe){iframe_count+=1}}});if(image_count>0||iframe_count>0||rocketlazy_count>0){lazyLoadInstance.update()}});var b=document.getElementsByTagName("body")[0];var config={childList:!0,subtree:!0};observer.observe(b,config)}},!1)</script><script data-no-minify="1" async src="https://chikenroad.net/wp-content/plugins/wp-rocket/assets/js/lazyload/17.8.3/lazyload.min.js"></script><script>function lazyLoadThumb(e,alt,l){var t='<img data-lazy-src="https://i.ytimg.com/vi/ID/hqdefault.jpg" alt="" width="480" height="360"><noscript><img src="https://i.ytimg.com/vi/ID/hqdefault.jpg" alt="" width="480" height="360"></noscript>',a='<button class="play" aria-label="play Youtube video"></button>';if(l){t=t.replace('data-lazy-','');t=t.replace('loading="lazy"','');t=t.replace(/<noscript>.*?<\/noscript>/g,'');}t=t.replace('alt=""','alt="'+alt+'"');return t.replace("ID",e)+a}function lazyLoadYoutubeIframe(){var e=document.createElement("iframe"),t="ID?autoplay=1";t+=0===this.parentNode.dataset.query.length?"":"&"+this.parentNode.dataset.query;e.setAttribute("src",t.replace("ID",this.parentNode.dataset.src)),e.setAttribute("frameborder","0"),e.setAttribute("allowfullscreen","1"),e.setAttribute("allow","accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture"),this.parentNode.parentNode.replaceChild(e,this.parentNode)}document.addEventListener("DOMContentLoaded",function(){var exclusions=[];var e,t,p,u,l,a=document.getElementsByClassName("rll-youtube-player");for(t=0;t<a.length;t++)(e=document.createElement("div")),(u='https://i.ytimg.com/vi/ID/hqdefault.jpg'),(u=u.replace('ID',a[t].dataset.id)),(l=exclusions.some(exclusion=>u.includes(exclusion))),e.setAttribute("data-id",a[t].dataset.id),e.setAttribute("data-query",a[t].dataset.query),e.setAttribute("data-src",a[t].dataset.src),(e.innerHTML=lazyLoadThumb(a[t].dataset.id,a[t].dataset.alt,l)),a[t].appendChild(e),(p=e.querySelector(".play")),(p.onclick=lazyLoadYoutubeIframe)});</script>
+<!-- Google tag (gtag.js) -->
+<script type="rocketlazyloadscript" async data-rocket-src="https://www.googletagmanager.com/gtag/js?id=G-V5VRBQDMFX"></script>
+<script type="rocketlazyloadscript">
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-V5VRBQDMFX');
+</script>
+
+</body>
+</html>
+<!-- This website is like a Rocket, isn't it? Performance optimized by WP Rocket. Learn more: https://wp-rocket.me - Debug: cached@1756858348 --
